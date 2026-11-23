@@ -21,39 +21,39 @@ msgstr ""
 #. news title
 msgctxt "20260311.html"
 msgid "Release GCompris 26.1"
-msgstr ""
+msgstr "GCompris 26.1 版本发布"
 
 #. paragraph
 msgctxt "20260311.html"
 msgid "Today we are releasing GCompris version 26.1."
-msgstr ""
+msgstr "今天，我们发布了GCompris 26.1版本。"
 
 #. paragraph
 msgctxt "20260311.html"
 msgid "It contains bug fixes and improvements on many activities."
-msgstr ""
+msgstr "它包含修复了许多错误和部分活动的改进。"
 
 #. paragraph
 msgctxt "20260311.html"
 msgid "It is fully translated in the following languages:"
-msgstr ""
+msgstr "它完全译成以下语言："
 
 #. list item
 msgctxt "20260311.html"
 msgid "{{ oneLocale }}"
-msgstr ""
+msgstr "{{ oneLocale }}"
 
 #. paragraph
 msgctxt "20260311.html"
 msgid "It is also partially translated in the following languages:"
-msgstr ""
+msgstr "它还被部分翻译成以下语言："
 
 #. The arguments are the language name and its percentage of completion. Keep
 #. the entries {{ oneLocale }} and {{ oneStatus }} as this, only move the %
 #. and/or reverse the order if needed for your locale.
 msgctxt "20260311.html"
 msgid "{{ oneLocale }} ({{ oneStatus }}%)"
-msgstr ""
+msgstr "{{ oneLocale }} ({{ oneStatus }}%)"
 
 #. paragraph
 msgctxt "20260311.html"
@@ -64,48 +64,51 @@ msgid ""
 "be available in the Android Play store, the F-Droid repository and the "
 "Windows store."
 msgstr ""
+"您可以在 <a href=\\\"https://gcompris.net/downloads{{ suffix }}.html\\\">下载"
+"页</a> 找到这个新版本的 GNU/Linux、Windows、Raspberry Pi 和 macOS 的包。此更"
+"新将很快在 Android Play 商店、F-Droid 仓库和 Windows 商店。"
 
 #. paragraph
 msgctxt "20260311.html"
 msgid "Thank you all, <br/>Timothée & Johnny"
-msgstr ""
+msgstr "感谢大家，<br/>Timothée & Johnny"
 
 #. news title
 msgctxt "20260923.html"
 msgid "Release GCompris 26.2"
-msgstr ""
+msgstr "GCompris 26.2 发布"
 
 #. paragraph
 msgctxt "20260923.html"
 msgid "Today we are releasing GCompris version 26.2."
-msgstr ""
+msgstr "今天，我们发布了GCompris 26.2版本。"
 
 #. paragraph
 msgctxt "20260923.html"
 msgid "It contains bug fixes and improvements on many activities."
-msgstr ""
+msgstr "它包含修复了许多错误和部分活动的改进。"
 
 #. paragraph
 msgctxt "20260923.html"
 msgid "It is fully translated in the following languages:"
-msgstr ""
+msgstr "它完全译成以下语言："
 
 #. list item
 msgctxt "20260923.html"
 msgid "{{ oneLocale }}"
-msgstr ""
+msgstr "{{ oneLocale }}"
 
 #. paragraph
 msgctxt "20260923.html"
 msgid "It is also partially translated in the following languages:"
-msgstr ""
+msgstr "它还被部分翻译成以下语言："
 
 #. The arguments are the language name and its percentage of completion. Keep
 #. the entries {{ oneLocale }} and {{ oneStatus }} as this, only move the %
 #. and/or reverse the order if needed for your locale.
 msgctxt "20260923.html"
 msgid "{{ oneLocale }} ({{ oneStatus }}%)"
-msgstr ""
+msgstr "{{ oneLocale }} ({{ oneStatus }}%)"
 
 #. paragraph
 msgctxt "20260923.html"
@@ -116,11 +119,14 @@ msgid ""
 "be available in the Android Play store, the F-Droid repository and the "
 "Windows store."
 msgstr ""
+"您可以在 <a href=\\\"https://gcompris.net/downloads{{ suffix }}.html\\\">下载"
+"页</a> 找到这个新版本的 GNU/Linux、Windows、Raspberry Pi 和 macOS 的包。此更"
+"新将很快在 Android Play 商店、F-Droid 仓库和 Windows 商店。"
 
 #. paragraph
 msgctxt "20260923.html"
 msgid "Thank you all, <br/>Timothée & Johnny"
-msgstr ""
+msgstr "感谢大家，<br/>Timothée & Johnny"
 
 #: gcompris.py:83
 msgctxt "language name, item list"
@@ -265,12 +271,12 @@ msgstr "意大利语"
 #: gcompris.py:111
 msgctxt "language name, item list"
 msgid "Georgian"
-msgstr ""
+msgstr "格鲁吉亚语"
 
 #: gcompris.py:112
 msgctxt "language name, item list"
 msgid "Kannada"
-msgstr ""
+msgstr "坎那达文"
 
 #: gcompris.py:113
 msgctxt "language name, item list"
@@ -305,7 +311,7 @@ msgstr "荷兰语"
 #: gcompris.py:119
 msgctxt "language name, item list"
 msgid "Norwegian Nynorsk"
-msgstr ""
+msgstr "挪威尼诺斯克语"
 
 #: gcompris.py:120
 msgctxt "language name, item list"
@@ -335,7 +341,7 @@ msgstr "俄语"
 #: gcompris.py:125
 msgctxt "language name, item list"
 msgid "Sanskrit"
-msgstr ""
+msgstr "梵语"
 
 #: gcompris.py:126
 msgctxt "language name, item list"
@@ -365,7 +371,7 @@ msgstr "瑞典语"
 #: gcompris.py:131
 msgctxt "language name, item list"
 msgid "Swahili"
-msgstr ""
+msgstr "斯瓦希里语"
 
 #: gcompris.py:132
 msgctxt "language name, item list"
@@ -410,7 +416,7 @@ msgstr "KDE 中国, Dasferco"
 
 #: gcompris.py:436
 msgid "For Christmas, offer GCompris to your children."
-msgstr ""
+msgstr "对于Christmas，向你的孩子们提供GCompris。"
 
 #: template/base.html:76 template/news.html:3 template/news.html:8
 #: template/newsall.html:3 template/newsall.html:8 template/singlenews.html:3
@@ -450,12 +456,12 @@ msgstr "贡献"
 #: template/base.html:117
 #, python-format
 msgid "Site last updated on %(revision_date)s."
-msgstr ""
+msgstr "最后更新于 %(revision_date)s 。"
 
 #: template/base.html:122
 #, python-format
 msgid "Site translated by: %(translators_names)s."
-msgstr ""
+msgstr "本网站由 %(translators_names)s 翻译。"
 
 #: template/christmas.html:3 template/christmas.html:10
 msgid "GCompris for Christmas"
@@ -547,11 +553,11 @@ msgstr "此外，您可以从下面的链接下载安装包。"
 
 #: template/downloads.html:24
 msgid "System requirements: Windows 10 or 11."
-msgstr ""
+msgstr "系统要求：Windows 10或11。"
 
 #: template/downloads.html:28
 msgid "We also provide an msi installer."
-msgstr ""
+msgstr "我们还提供一个msi安装器。"
 
 #: template/downloads.html:32
 msgid ""
@@ -559,12 +565,14 @@ msgid ""
 "properly, please use the entry GCompris (Safe Mode) in the start menu to "
 "launch GCompris with the software rendering mode."
 msgstr ""
+"注意：如果您的系统不支持 Direct3D 11，或 Direct3D 11 无法正常工作，请使用开始"
+"菜单中的“GCompris（安全模式）”入口，以软件渲染模式启动 GCompris。"
 
 #: template/downloads.html:33
 msgid ""
 "The last version available for Windows 7 and 8 can be downloaded from the "
 "link below."
-msgstr ""
+msgstr "最新版本的 Windows 7 和 8 可以从下面的链接下载。"
 
 #: template/downloads.html:38
 msgid ""
@@ -619,6 +627,9 @@ msgid ""
 "href= \"https://gcompris.net/download/qt/android/GCompris-Android-release-"
 "signed-aligned-armeabi-v7a-dl-4.3.1.apk\">GCompris 4.3.1</a>."
 msgstr ""
+"对于运行 Android 4.1 到 8.0的设备，最后一个兼容版本是 <a href= \"https://"
+"gcompris.net/download/qt/android/GCompris-Android-release-signed-aligned-"
+"armeabi-v7a-dl-4.3.1.apk\">GCompris 4.3.1</a>。"
 
 #: template/downloads.html:73
 msgid ""
@@ -626,6 +637,9 @@ msgid ""
 "href= \"https://gcompris.net/download/qt/android/GCompris-Android-release-"
 "signed-aligned-armeabi-v7a-dl-0.81.apk\">GCompris 0.81</a>."
 msgstr ""
+"对于运行 Android 2.3 到 4.0的设备，最后一个兼容版本是 <a href= \"https://"
+"gcompris.net/download/qt/android/GCompris-Android-release-signed-aligned-"
+"armeabi-v7a-dl-0.81.apk\">GCompris 0.81</a>。"
 
 #: template/downloads.html:84
 msgid "macOS"
@@ -635,11 +649,11 @@ msgstr "macOS"
 msgid ""
 "The latest version is not yet available on macOS due to lack of "
 "infrastructure to build and test it."
-msgstr ""
+msgstr "由于缺乏构建和测试的基础设施，最新版本尚未在 macOS 上提供。"
 
 #: template/downloads.html:89
 msgid "You can download the last version available macOS from the link below."
-msgstr ""
+msgstr "您可以从下面的链接下载适用于 macOS 的最新版本。"
 
 #: template/downloads.html:90
 msgid "Built and tested on macOS 10.13."
@@ -664,7 +678,7 @@ msgstr ""
 
 #: template/downloads.html:108
 msgid "System requirements: linux kernel 5.15, glibc 2.35."
-msgstr ""
+msgstr "系统要求：linux 内核5.15，glibc 2.35。"
 
 #: template/downloads.html:112 template/downloads.html:148
 msgid ""
@@ -706,18 +720,21 @@ msgid ""
 "apps/details/org.kde.gcompris\">Flathub</a> or from the <a href=\"https://"
 "snapcraft.io/gcompris\">Snap store</a>."
 msgstr ""
+"另外，您也可以通过 <a href=\"https://flathub.org/apps/details/org.kde."
+"gcompris\">Flathub</a> 或 <a href=\"https://snapcraft.io/gcompris\">Snap 商店"
+"</a> 来安装 GCompris。"
 
 #: template/downloads.html:121
 msgid ""
 "The last version available for 32bit Linux distributions can be downloaded "
 "from the following link."
-msgstr ""
+msgstr "32位 Linux 发行版的最新版本可以从以下链接下载。"
 
 #: template/downloads.html:121
 msgid ""
 "System requirements: linux kernel 3.10, glibc 2.17, pulseaudio, gstreamer "
 "1.0."
-msgstr ""
+msgstr "Linux 内核 3.10、glibc 2.17、PulseAudio 音频服务以及 GStreamer 1.0。"
 
 #: template/downloads.html:135
 msgid "Raspberry Pi"
@@ -725,7 +742,7 @@ msgstr "树莓派"
 
 #: template/downloads.html:139
 msgid "We provide a standalone package for Raspberry Pi (64bit)."
-msgstr ""
+msgstr "我们为树莓派(64位)提供了一个独立的软件包。"
 
 #: template/downloads.html:139
 msgid "It was tested only on Raspberry Pi 3."
@@ -735,11 +752,11 @@ msgstr "只在树莓派3上进行了测试。"
 msgid ""
 "The last version available for 32bit is the version 4.3 at the following "
 "link:"
-msgstr ""
+msgstr "32位可用的最新版本是4.3版本，链接如下："
 
 #: template/downloads.html:164 template/schools.html:42
 msgid "GCompris-teachers"
-msgstr ""
+msgstr "GCompris 教师端"
 
 #: template/downloads.html:168
 #, python-format
@@ -750,11 +767,15 @@ msgid ""
 "\">Schools page</a>. Note that to use it, you should use the same version of "
 "the main GCompris application."
 msgstr ""
+"GCompris-teachers 是一款教师配套应用，可帮助教师更好地在课堂中使用 GCompris。"
+"您可以在我们的<a href=\"https://gcompris.net/schools%(suffix)s.html#gcompris-"
+"teachers\">学校页面</a>了解更多详情。请注意，使用该应用时，应确保其与主程序 "
+"GCompris 的版本相同。"
 
 #: template/downloads.html:169
 msgid ""
 "GCompris-teachers is available for GNU/Linux and Windows operating systems."
-msgstr ""
+msgstr "GCompris 教师端可用于 GNU/Linux 和 Windows 操作系统。"
 
 #: template/downloads.html:183
 msgid "Source code"
@@ -773,6 +794,8 @@ msgid ""
 "To check the integrity of your downloads, you can get the original SHA-256 "
 "hash of the files by adding \".sha256\" at the end of their download url."
 msgstr ""
+"如需校验下载文件的完整性，您可以在下载地址末尾添加“.sha256”，即可获取该文件原"
+"始的 SHA-256 哈希值。"
 
 #: template/downloads.html:205
 #, python-format
@@ -780,6 +803,8 @@ msgid ""
 "The source tarball and the Linux installer are signed with the GPG key from "
 "Timothée Giet (public key: %(public_gpg_key)s)"
 msgstr ""
+"源码 tarball 和 Linux 安装包均使用 Timothée Giet 的 GPG 密钥进行了签名（公"
+"钥：%(public_gpg_key)s）"
 
 #: template/downloads.html:207
 msgid "sig files:"
@@ -787,7 +812,7 @@ msgstr "签名文件:"
 
 #: template/faq.html:3
 msgid "FAQ - GCompris"
-msgstr ""
+msgstr "常见问题 - GCompris"
 
 #: template/faq.html:8
 msgid "Frequently Asked Questions"
@@ -795,7 +820,7 @@ msgstr "常见问题解答"
 
 #: template/faq.html:13
 msgid "Why are some assets not contained in the software itself?"
-msgstr ""
+msgstr "为什么软件本身没有包含所有资产？"
 
 #: template/faq.html:14
 msgid ""
@@ -806,6 +831,10 @@ msgid ""
 "installer size we decided to not include those and let users download them "
 "from the software if they want to."
 msgstr ""
+"若将全部语言的语音都打包进安装程序，会导致安装包体积过大，而多数用户往往只关"
+"心自己所用语言的语音。同时，额外的图片和背景音乐占用空间较大，且并非使用软件"
+"所必需。因此，为了尽可能缩小基础安装包的体积，我们决定不将这些内容包含在内，"
+"而是让用户根据需要在软件中自行下载。"
 
 #: template/faq.html:15
 msgid ""
@@ -813,16 +842,20 @@ msgid ""
 "disable the option \"Enable automatic downloads/updates of external assets\" "
 "in the main configuration page."
 msgstr ""
+"如果您不想让软件自动下载任何内容，可以在主设置页面中关闭“启用外部资源自动下"
+"载/更新”这一选项。"
 
 #: template/faq.html:17
 msgid "How can I manually download and install the extra assets?"
-msgstr ""
+msgstr "我如何手动下载和安装额外的资产？"
 
 #: template/faq.html:18
 msgid ""
 "IMPORTANT: for GCompris versions older than 4.0, you need to replace "
 "\"data3\" with \"data2\" in all instructions below."
 msgstr ""
+"重要提示：对于超过 4.0 的GCompris 版本，您需要在下面的所有说明中将“data3”改"
+"为“data2”。"
 
 #: template/faq.html:19
 msgid ""
@@ -830,10 +863,12 @@ msgid ""
 "in the .rcc filenames. So you need to look in the \"Contents\" files what is "
 "the name of the latest one before downloading it. For example:"
 msgstr ""
+"重要提示：从 GCompris 4.0版本，我们在 .rcc 文件名中添加了最后更新的日期。 所"
+"以你需要在“内容”文件中看看最近一个文件的名字。例如："
 
 #: template/faq.html:19
 msgid "For older versions, the filenames don't contain the date. Example:"
-msgstr ""
+msgstr "对于旧版本，文件名不包含日期。例如："
 
 #: template/faq.html:20
 msgid ""
@@ -842,6 +877,9 @@ msgid ""
 "aac\" for macOS systems. Also, replace \"-localeCode\" with the code of your "
 "locale."
 msgstr ""
+"在以下说明中，请将 codeName 替换为 Windows 系统的“mp3”，或 Linux 或 Android "
+"系统的“ogg”，或 macOS 系统的“aac”。同时，请将 localeCode 替换为您所在区域的代"
+"码。"
 
 #: template/faq.html:20
 msgid ""
@@ -849,111 +887,123 @@ msgid ""
 "the date you found in the \"Contents\" file; for older versions, remove the "
 "\"-date\" part."
 msgstr ""
+"如上所述，从 GCompris 4.0 版本开始，请将“-date”替换为您在“Contents”文件中找到"
+"的日期；对于较旧的版本，请删除“-date”部分。"
 
 #: template/faq.html:21
 msgid "You can download the extra assets from this link:"
-msgstr ""
+msgstr "您可以从以下链接下载额外的资源文件："
 
 #: template/faq.html:25
 msgid ""
 "For the background music, you need to go in the folder named "
 "\"backgroundMusic\" and download those 2 files:"
 msgstr ""
+"对于背景音乐，您需要进入名为“backgroundMusic”的文件夹，并下载这两个文件："
 
 #: template/faq.html:30
 msgid ""
 "Then copy those 2 files in a folder named \"backgroundMusic\" in the cache "
 "folder of the application."
 msgstr ""
+"然后将这两个文件复制到应用程序缓存文件夹中名为“backgroundMusic”的文件夹里。"
 
 #: template/faq.html:31
 msgid ""
 "For the voices, you need to go in the folder named \"voices-codecName\" and "
 "download those 2 files:"
-msgstr ""
+msgstr "对于语音，您需要进入名为“voices-codeName”的文件夹，并下载这两个文件："
 
 #: template/faq.html:36
 msgid ""
 "Then copy those 2 files in a folder named \"voices-codecName\" in the cache "
 "folder of the application."
 msgstr ""
+"然后将这两个文件复制到应用程序缓存文件夹中名为“backgroundMusic”的文件夹里。"
 
 #: template/faq.html:37
 msgid ""
 "For the images, you need to go in the folder named \"words\" and download "
 "those 2 files:"
 msgstr ""
+"对于背景音乐，您需要进入名为“backgroundMusic”的文件夹，并下载这两个文件："
 
 #: template/faq.html:42
 msgid ""
 "Then copy those 2 files in a folder named \"words\" in the cache folder of "
 "the application."
 msgstr ""
+"然后将这两个文件复制到应用程序缓存文件夹中名为“backgroundMusic”的文件夹里。"
 
 #: template/faq.html:43
 msgid ""
 "The path to the cache folder is different depending on the operating system."
-msgstr ""
+msgstr "缓存文件夹的路径因操作系统而不同。"
 
 #: template/faq.html:44
 msgid "Path on Windows:"
-msgstr ""
+msgstr "windows 路径："
 
 #: template/faq.html:48
 msgid "Path on Linux:"
-msgstr ""
+msgstr "Linux 路径："
 
 #: template/faq.html:52
 msgid "Path on Android (you need to have root access to edit this folder):"
-msgstr ""
+msgstr "Android 上的路径(您需要有Root权限才能编辑此文件夹)："
 
 #: template/faq.html:56
 msgid "Path on macOS:"
-msgstr ""
+msgstr "macOS 路径："
 
 #: template/faq.html:61
 msgid "Is GCompris a GNU package or a KDE package?"
-msgstr ""
+msgstr "GCompris 是一个 GNU 包还是 KDE 软件包？"
 
 #: template/faq.html:62
 msgid ""
 "It is both. From the beginning, GCompris has always been and still is a GNU "
 "package. Since 2014 it is maintained by the KDE community."
 msgstr ""
+"两者皆是。GCompris 从一开始就属于 GNU 软件包，现在也依然是。自 2014 年以来，"
+"它由 KDE 社区负责维护。"
 
 #: template/faq.html:64
 msgid "Why is it called GCompris?"
-msgstr ""
+msgstr "它为什么叫做 GCompris ？"
 
 #: template/faq.html:65
 msgid ""
 "The name GCompris sounds like \"J'ai compris\" in French, which means \"I "
 "understand\" in English. Also, the G stands for GNU."
 msgstr ""
+"GCompris 这个名字的发音在法语中类似“J'ai compris”，在英语中意为“我懂了”。另"
+"外，其中的 G 代表 GNU 。"
 
 #: template/faq.html:67
 msgid "Does this software depend on non-free packages or content?"
-msgstr ""
+msgstr "该软件是否依赖非免费软件包或内容？"
 
 #: template/faq.html:68
 msgid ""
 "All the content and dependencies are under licenses compatible with the "
 "AGPLv3 license."
-msgstr ""
+msgstr "所有内容和依赖关系都属于与 AGPLv3 许可兼容的许可范围。"
 
 #: template/faq.html:70
 msgid "Why is it not available for iOS?"
-msgstr ""
+msgstr "为什么它没有 iOS 版本？"
 
 #: template/faq.html:71
 msgid ""
 "The requirements to build and publish software for iOS are not compatible "
 "with the GPLv3 and AGPLv3 licenses used by this software."
 msgstr ""
+"因为构建和发布 iOS 软件的要求不符合 GPLv3 和该软件使用的 AGPLv3 许可证。"
 
 #: template/faq.html:73
 msgid "Why is it not available on the amazon store?"
-msgstr ""
+msgstr "为什么它在亚马逊商店不可用？"
 
 #: template/faq.html:74
 msgid ""
@@ -962,6 +1012,9 @@ msgid ""
 "you can directly install the latest apk from our website, and use a third "
 "party launcher to access the application from a child profile."
 msgstr ""
+"对于 Android，我们已经发布在 Play 商店和 F-Droid 上；若要在所有应用商店都上"
+"架，工作量会过于繁重。如果您使用的是 Fire 平板，可以直接从我们的网站安装最新"
+"的 APK，然后借助第三方启动器，在儿童用户配置下打开该应用。"
 
 #: template/index.html:3
 msgid "GCompris Educational Software"
@@ -981,7 +1034,7 @@ msgstr "点击或轻击"
 
 #: template/index.html:97
 msgid "Identify colors"
-msgstr ""
+msgstr "区分颜色。"
 
 #: template/index.html:103
 msgid "Learn clock"
@@ -993,15 +1046,15 @@ msgstr "键盘训练"
 
 #: template/index.html:115
 msgid "Learn additions"
-msgstr ""
+msgstr "学习加法"
 
 #: template/index.html:121
 msgid "Discover the watercycle"
-msgstr ""
+msgstr "发现水循环"
 
 #: template/index.html:127
 msgid "Play chess against your friend"
-msgstr ""
+msgstr "和您的朋友下棋"
 
 #: template/index.html:133
 msgid "Click on a lowercase letter"
@@ -1085,23 +1138,23 @@ msgstr "所有新闻"
 msgid ""
 "GCompris is officially recommended for teachers in the following countries "
 "and states:"
-msgstr ""
+msgstr "在以下国家和州，GCompris 是官方推荐给教师使用的软件："
 
 #: template/schools.html:15
 msgid "France"
-msgstr ""
+msgstr "法国"
 
 #: template/schools.html:16
 msgid "Italy"
-msgstr ""
+msgstr "意大利"
 
 #: template/schools.html:17
 msgid "Kerala"
-msgstr ""
+msgstr "克尔曼"
 
 #: template/schools.html:18
 msgid "Lithuania"
-msgstr ""
+msgstr "立陶宛"
 
 #: template/schools.html:21
 msgid ""
@@ -1162,7 +1215,7 @@ msgstr ""
 
 #: template/schools.html:34
 msgid "Datasets"
-msgstr ""
+msgstr "数据集"
 
 #: template/schools.html:35
 msgid ""
@@ -1174,6 +1227,11 @@ msgid ""
 "can grade the activity for children who can only read numbers or make it "
 "harder for children who can read both numbers and words."
 msgstr ""
+"从 1.0 版本开始，GCompris 支持教育工作者根据每个孩子的技能水平选择活动难度。"
+"例如，在一个练习数字的活动中，您可以选定孩子可以练习哪些数字，而把更大、更难"
+"的数字留到后续阶段。再比如，在一个要求孩子按时间顺序排列图片的活动中，您可以"
+"为只能认读数字的孩子设置较低难度，也可以为能够同时认读数字和文字的孩子提高难"
+"度。"
 
 #: template/schools.html:38
 msgid ""
@@ -1203,10 +1261,14 @@ msgid ""
 "teachers\">Download page</a>, and find the manual to learn more about from "
 "the link below."
 msgstr ""
+"GCompris 教师端 是一款教师配套应用，可帮助教师在课堂上更好地使用 GCompris。它"
+"允许教师创建自定义数据集，并获取学生在部分活动中的成绩。您可以从我们的<a "
+"href=\"https://gcompris.net/downloads%(suffix)s.html#gcompris-teachers\">下载"
+"页面</a>下载该应用，并可通过下方链接查看使用手册以了解更多详情。"
 
 #: template/schools.html:45
 msgid "GCompris-teachers manual"
-msgstr ""
+msgstr "GCompris 教师助手"
 
 #: template/screenshot.html:33
 msgid "Description:"
@@ -1232,40 +1294,40 @@ msgstr "致谢："
 
 #: template/screenshots.html:36
 msgid "Select a category"
-msgstr ""
+msgstr "选择一个分类"
 
 #: template/screenshots.html:38
 msgid "All"
-msgstr ""
+msgstr "全部"
 
 #: template/screenshots.html:39
 msgid "Computer"
-msgstr ""
+msgstr "电脑"
 
 #: template/screenshots.html:40
 msgid "Discovery"
-msgstr ""
+msgstr "发现"
 
 #: template/screenshots.html:41
 msgid "Sciences"
-msgstr ""
+msgstr "科学"
 
 #: template/screenshots.html:42
 msgid "Fun"
-msgstr ""
+msgstr "有趣"
 
 #: template/screenshots.html:43
 msgid "Mathematics"
-msgstr ""
+msgstr "数学"
 
 #: template/screenshots.html:44
 msgid "Puzzle"
-msgstr ""
+msgstr "解谜"
 
 #: template/screenshots.html:45
 msgid "Reading"
-msgstr ""
+msgstr "阅读"
 
 #: template/screenshots.html:46
 msgid "Strategy"
-msgstr ""
+msgstr "策略"
