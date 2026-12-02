@@ -1,0 +1,28 @@
+{% extends "template/onenews.html" %}
+{% set title = 'GCompris 26.2 发布' %}
+{% set withlongcontent = 0 %}
+{% block content %}
+<img src='{{ newsFolder }}images/r26.2.png' class='col-xs-12 col-md-4' alt='gcompris 26.2' style='float: right; padding-left: 10px; cursor: pointer;' onclick="window.open('{{ newsFolder }}images/r26.2.png')"/>
+
+<p>今天，我们发布了GCompris 26.2版本。</p>
+<p>它包含修复了许多错误和部分活动的改进。</p>
+
+<p>它完全译成以下语言：</p>
+<ul>
+  {% for oneLocale in fullyTranslatedLocales %}
+  <li class="puce">{{ oneLocale }}</li>
+  {% endfor %}
+</ul>
+
+<p>它还被部分翻译成以下语言：</p>
+<ul>
+  {% for oneLocale,oneStatus in partiallyTranslatedLocales %}
+  <li class="puce">{{ oneLocale }} ({{ oneStatus }}%)</li>
+  {% endfor %}
+</ul>
+
+<p>您可以在 <a href="https://gcompris.net/downloads{{ suffix }}.html">下载页</a> 找到这个新版本的 GNU/Linux、Windows、Raspberry Pi 和 macOS 的包。此更新将很快在 Android Play 商店、F-Droid 仓库和 Windows 商店。</p>
+
+<p>感谢大家，<br/>Timothée & Johnny</p>
+
+{% endblock %}

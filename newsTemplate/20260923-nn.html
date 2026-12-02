@@ -1,0 +1,28 @@
+{% extends "template/onenews.html" %}
+{% set title = 'GCompris 26.2 er ute' %}
+{% set withlongcontent = 0 %}
+{% block content %}
+<img src='{{ newsFolder }}images/r26.2.png' class='col-xs-12 col-md-4' alt='gcompris 26.2' style='float: right; padding-left: 10px; cursor: pointer;' onclick="window.open('{{ newsFolder }}images/r26.2.png')"/>
+
+<p>I dag gjev me ut GCompris versjon 26.2.</p>
+<p>Denne versjonen inneheld feilrettingar og forbetringar for mange aktivitetar.</p>
+
+<p>Programmet er fullstendig omsett til desse språka:</p>
+<ul>
+  {% for oneLocale in fullyTranslatedLocales %}
+  <li class="puce">{{ oneLocale }}</li>
+  {% endfor %}
+</ul>
+
+<p>Det er òg delvis omsett til desse språka:</p>
+<ul>
+  {% for oneLocale,oneStatus in partiallyTranslatedLocales %}
+  <li class="puce">{{ oneLocale }} ({{ oneStatus }} %)</li>
+  {% endfor %}
+</ul>
+
+<p>Du finn pakkar for denne nye versjonen for GNU/Linux, Windows, Android og Raspberry Pi på <a href="https://gcompris.net/downloads{{ suffix }}.html">nedlastings­sida</a>. Oppdateringa er òg snart tilgjengeleg på Android Play Store, i F-Droid og på Windows Store.</p>
+
+<p>Takk, alle saman!<br/>Timothée & Johnny</p>
+
+{% endblock %}
