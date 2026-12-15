@@ -1,0 +1,43 @@
+{% extends "template/onenews.html" %}
+{% set title = 'Release GCompris 27.0' %}
+{% set withlongcontent = 0 %}
+{% block content %}
+<img src='{{ newsFolder }}images/r27.0.png' class='col-xs-12 col-md-4' alt='gcompris 27.0' style='float: right; padding-left: 10px; cursor: pointer;' onclick="window.open('{{ newsFolder }}images/r27.0.png')"/>
+
+<p>Today we are releasing GCompris version 27.0.</p>
+<p>We are also releasing the second major version of our companion tool for teachers: GCompris-teachers! You can find more information about it on the <a href="https://gcompris.net/schools{{ suffix }}.html#gcompris-teachers">schools page</a>.</p>
+<p>This new version contains 202 activities, including 5 new ones:</p>
+<ul>
+<li class="puce">"Compass" is an activity for drawing using a compass to learn about circles and arcs.</li>
+<li class="puce">"Keyboard training" is a simple activity to discover the keyboard and type the letter displayed.</li>
+<li class="puce">"Peg solitaire" is a board game where the goal is to only have one piece on the board at the end.</li>
+<li class="puce">"Polygons" is a geometry activity to learn about special polygons and draw them in a grid.</li>
+<li class="puce">"Sixteen" is a logic game where we need to reproduce the image by sliding rows and columns.</li>
+</ul>
+<br/>
+<p>It also contains bug fixes and improvements on multiple activities.</p>
+<p>We added keyboard controls to multiple activities.</p>
+
+<p>On the teachers tool, we added new editors and data visualisation for multiple activities, you can find the list in the <a href="https://invent.kde.org/education/gcompris/-/wikis/Teacher-administration-tool#supported-activities">wiki</a>.</p>
+<p>We also added the possibility to create and send sequences of activities/datasets to the clients.</p>
+
+
+<p>It is fully translated in the following languages:</p>
+<ul>
+  {% for oneLocale in fullyTranslatedLocales %}
+  <li class="puce">{{ oneLocale }}</li>
+  {% endfor %}
+</ul>
+
+<p>It is also partially translated in the following languages:</p>
+<ul>
+  {% for oneLocale,oneStatus in partiallyTranslatedLocales %}
+  <li class="puce">{{ oneLocale }} ({{ oneStatus }}%)</li>
+  {% endfor %}
+</ul>
+
+<p>You can find packages of this new version for GNU/Linux, Windows, Android and Raspberry Pi on the <a href="https://gcompris.net/downloads{{ suffix }}.html">download page</a>. This update will also be available soon in the Android Play store, the F-Droid repository and the Windows store.</p>
+
+<p>Thank you all, <br/>Timothée & Johnny</p>
+
+{% endblock %}
