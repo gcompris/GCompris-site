@@ -341,6 +341,10 @@ translationStatus = {
     "20260923.html": {
         "fullyTranslated": ['ar', 'bg', 'br', 'ca', 'ca@valencia', 'cs', 'el', 'es', 'eu', 'fr', 'he', 'hr', 'it', 'lt', 'lv', 'ml', 'nl', 'pl', 'pt', 'pt_BR', 'ru', 'sk', 'sl', 'sq', 'sv', 'tr', 'uk'],
         "partiallyTranslated": [['az', 87], ['be', 83], ['de', 94], ['en_GB', 96], ['eo', 96], ['et', 86], ['fi', 94], ['gl', 97], ['hu', 97], ['id', 98], ['ka', 89], ['kn', 85], ['mk', 81], ['nn', 89], ['ro', 97], ['sa', 97], ['sw', 88], ['ta', 85], ['zh_TW', 85]]
+    },
+    "20270218.html": {
+        "fullyTranslated": [],
+        "partiallyTranslated": []
     }
 }
 
