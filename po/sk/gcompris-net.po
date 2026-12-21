@@ -10,7 +10,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PROJECT VERSION\n"
 "Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
-"POT-Creation-Date: 2026-09-24 02:17+0000\n"
+"POT-Creation-Date: 2026-12-21 02:35+0000\n"
 "PO-Revision-Date: 2026-04-10 12:00+0200\n"
 "Last-Translator: Miroslav Ďurian <aasami@gmail.com>\n"
 "Language-Team: Slovak <kde-i18n-doc@kde.org>\n"
@@ -21,65 +21,6 @@ msgstr ""
 "Plural-Forms: nplurals=3; plural=(n==1) ? 0 : (n>=2 && n<=4) ? 1 : 2;\n"
 "Generated-By: Babel 0.9.6\n"
 "X-Generator: Lokalize 22.12.2\n"
-
-#. news title
-msgctxt "20260311.html"
-msgid "Release GCompris 26.1"
-msgstr "Vydanie GCompris 2.4"
-
-#. paragraph
-msgctxt "20260311.html"
-msgid "Today we are releasing GCompris version 26.1."
-msgstr "Dnes vydávame GCompris vo verzii 3.2."
-
-#. paragraph
-msgctxt "20260311.html"
-msgid "It contains bug fixes and improvements on many activities."
-msgstr ""
-"Tiež obsahuje novú grafiku pre všetky aktivty na cvičenie pamäti a \\"
-"\"Skladačka pre najmenších\\\"."
-
-#. paragraph
-msgctxt "20260311.html"
-msgid "It is fully translated in the following languages:"
-msgstr "Je plne preložený do nasledujúcich jazykov:"
-
-#. list item
-msgctxt "20260311.html"
-msgid "{{ oneLocale }}"
-msgstr "{{ oneLocale }}"
-
-#. paragraph
-msgctxt "20260311.html"
-msgid "It is also partially translated in the following languages:"
-msgstr "Je tiež čiastočne preložený do nasledujúcich jazykov:"
-
-#. The arguments are the language name and its percentage of completion. Keep
-#. the entries {{ oneLocale }} and {{ oneStatus }} as this, only move the %
-#. and/or reverse the order if needed for your locale.
-msgctxt "20260311.html"
-msgid "{{ oneLocale }} ({{ oneStatus }}%)"
-msgstr "{{ oneLocale }} ({{ oneStatus }}%)"
-
-#. paragraph
-msgctxt "20260311.html"
-msgid ""
-"You can find packages of this new version for GNU/Linux, Windows, Android, "
-"and Raspberry Pi on the <a href=\\\"https://gcompris.net/"
-"downloads{{ suffix }}.html\\\">download page</a>. Also this update will soon "
-"be available in the Android Play store, the F-Droid repository and the "
-"Windows store."
-msgstr ""
-"Ako obvykle, možete nájsť balíčky v tejto novej verzii pre GNU/Linux, "
-"Windows, Android, Raspberry Pi a macOS na <a href=\\\"https://gcompris.net/"
-"downloads{{ suffix }}.html\\\">stránke sťahovania</a>. Táto aktuálizácia "
-"bude čoskoro dostupná aj v Androidovom Obchode Play, v repozitári F-Droidu a "
-"v Obchode Windows."
-
-#. paragraph
-msgctxt "20260311.html"
-msgid "Thank you all, <br/>Timothée & Johnny"
-msgstr "Vďaka Vám všetkým! <br/>Timothée & Johnny"
 
 #. news title
 msgctxt "20260923.html"
@@ -134,6 +75,188 @@ msgstr ""
 
 #. paragraph
 msgctxt "20260923.html"
+msgid "Thank you all, <br/>Timothée & Johnny"
+msgstr "Vďaka Vám všetkým! <br/>Timothée & Johnny"
+
+#. news title
+#, fuzzy
+#| msgctxt "20260311.html"
+#| msgid "Release GCompris 26.1"
+msgctxt "20270218.html"
+msgid "Release GCompris 27.0"
+msgstr "Vydanie GCompris 2.4"
+
+#. paragraph
+#, fuzzy
+#| msgctxt "20260311.html"
+#| msgid "Today we are releasing GCompris version 26.1."
+msgctxt "20270218.html"
+msgid "Today we are releasing GCompris version 27.0."
+msgstr "Dnes vydávame GCompris vo verzii 3.2."
+
+#. paragraph
+#, fuzzy
+#| msgctxt "20260204.html"
+#| msgid ""
+#| "We are also releasing the first official version of our companion tool "
+#| "for teachers: GCompris-teachers! You can find more information about it "
+#| "on the <a href=\\\"https://gcompris.net/schools{{ suffix }}.html#gcompris-"
+#| "teachers\\\">schools page</a>."
+msgctxt "20270218.html"
+msgid ""
+"We are also releasing the second major version of our companion tool for "
+"teachers: GCompris-teachers! You can find more information about it on the "
+"<a href=\\\"https://gcompris.net/schools{{ suffix }}.html#gcompris-teachers\\"
+"\">schools page</a>."
+msgstr ""
+"Tiež vydávame prvú oficiálnu verziu nášho sprievodného nástroja pre "
+"učiteľov: GCompris-teachers! Viac informácií nájdete na <a href=\\\"https://"
+"gcompris.net/schools{{ suffix }}.html#gcompris-teachers\\\">stránke pre "
+"školy</a>."
+
+#. paragraph
+#, fuzzy
+#| msgctxt "20260204.html"
+#| msgid "This new version contains 197 activities, including 2 new ones:"
+msgctxt "20270218.html"
+msgid "This new version contains 202 activities, including 5 new ones:"
+msgstr "Obsahuje 182 aktivít, vrátane 8 nových:"
+
+#. list item
+#, fuzzy
+#| msgctxt "20260204.html"
+#| msgid ""
+#| "\\\"Drawing wheels\\\" is an activity for drawing using a gear rotating "
+#| "in a cogwheel."
+msgctxt "20270218.html"
+msgid ""
+"\\\"Compass\\\" is an activity for drawing using a compass to learn about "
+"circles and arcs."
+msgstr ""
+"\\\"Kreslenie kolieskami\\\" je aktivita na kreslenie pomocou ozubeného "
+"kolieska rotujúceho v ozubenom kolese."
+
+#. list item
+msgctxt "20270218.html"
+msgid ""
+"\\\"Keyboard training\\\" is a simple activity to discover the keyboard and "
+"type the letter displayed."
+msgstr ""
+
+#. list item
+msgctxt "20270218.html"
+msgid ""
+"\\\"Peg solitaire\\\" is a board game where the goal is to only have one "
+"piece on the board at the end."
+msgstr ""
+
+#. list item
+msgctxt "20270218.html"
+msgid ""
+"\\\"Polygons\\\" is a geometry activity to learn about special polygons and "
+"draw them in a grid."
+msgstr ""
+
+#. list item
+msgctxt "20270218.html"
+msgid ""
+"\\\"Sixteen\\\" is a logic game where we need to reproduce the image by "
+"sliding rows and columns."
+msgstr ""
+
+#. paragraph
+#, fuzzy
+#| msgctxt "20260204.html"
+#| msgid "It also contains bug fixes and improvements on multiple activities."
+msgctxt "20270218.html"
+msgid "It also contains bug fixes and improvements on multiple activities."
+msgstr ""
+"Tiež obsahuje novú grafiku pre všetky aktivty na cvičenie pamäti a \\"
+"\"Skladačka pre najmenších\\\"."
+
+#. paragraph
+msgctxt "20270218.html"
+msgid "We added keyboard controls to multiple activities."
+msgstr ""
+
+#. paragraph
+msgctxt "20270218.html"
+msgid ""
+"On the teachers tool, we added new editors and data visualisation for "
+"multiple activities, you can find the list in the <a href=\\\"https://invent."
+"kde.org/education/gcompris/-/wikis/Teacher-administration-tool#supported-"
+"activities\\\">wiki</a>."
+msgstr ""
+
+#. paragraph
+msgctxt "20270218.html"
+msgid ""
+"We also added the possibility to create and send sequences of activities/"
+"datasets to the clients."
+msgstr ""
+
+#. paragraph
+#, fuzzy
+#| msgctxt "20260311.html"
+#| msgid "It is fully translated in the following languages:"
+msgctxt "20270218.html"
+msgid "It is fully translated in the following languages:"
+msgstr "Je plne preložený do nasledujúcich jazykov:"
+
+#. list item
+#, fuzzy
+#| msgctxt "20260311.html"
+#| msgid "{{ oneLocale }}"
+msgctxt "20270218.html"
+msgid "{{ oneLocale }}"
+msgstr "{{ oneLocale }}"
+
+#. paragraph
+#, fuzzy
+#| msgctxt "20260311.html"
+#| msgid "It is also partially translated in the following languages:"
+msgctxt "20270218.html"
+msgid "It is also partially translated in the following languages:"
+msgstr "Je tiež čiastočne preložený do nasledujúcich jazykov:"
+
+#. The arguments are the language name and its percentage of completion. Keep
+#. the entries {{ oneLocale }} and {{ oneStatus }} as this, only move the %
+#. and/or reverse the order if needed for your locale.
+#, fuzzy
+#| msgctxt "20260311.html"
+#| msgid "{{ oneLocale }} ({{ oneStatus }}%)"
+msgctxt "20270218.html"
+msgid "{{ oneLocale }} ({{ oneStatus }}%)"
+msgstr "{{ oneLocale }} ({{ oneStatus }}%)"
+
+#. paragraph
+#, fuzzy
+#| msgctxt "20260204.html"
+#| msgid ""
+#| "You can find packages of this new version for GNU/Linux, Windows, Android "
+#| "and Raspberry Pi on the <a href=\\\"https://gcompris.net/"
+#| "downloads{{ suffix }}.html\\\">download page</a>. This update will also "
+#| "be available soon in the Android Play store, the F-Droid repository and "
+#| "the Windows store."
+msgctxt "20270218.html"
+msgid ""
+"You can find packages of this new version for GNU/Linux, Windows, Android "
+"and Raspberry Pi on the <a href=\\\"https://gcompris.net/"
+"downloads{{ suffix }}.html\\\">download page</a>. This update will also be "
+"available soon in the Android Play store, the F-Droid repository and the "
+"Windows store."
+msgstr ""
+"Ako obvykle, možete nájsť balíčky v tejto novej verzii pre GNU/Linux, "
+"Windows, Android, Raspberry Pi a macOS na <a href=\\\"https://gcompris.net/"
+"downloads{{ suffix }}.html\\\">stránke sťahovania</a>. Táto aktuálizácia "
+"bude čoskoro dostupná aj v Androidovom Obchode Play, v repozitári F-Droidu a "
+"v Obchode Windows."
+
+#. paragraph
+#, fuzzy
+#| msgctxt "20260311.html"
+#| msgid "Thank you all, <br/>Timothée & Johnny"
+msgctxt "20270218.html"
 msgid "Thank you all, <br/>Timothée & Johnny"
 msgstr "Vďaka Vám všetkým! <br/>Timothée & Johnny"
 
@@ -1408,29 +1531,25 @@ msgstr "Čítanie"
 msgid "Strategy"
 msgstr "Stratégia"
 
-#~ msgctxt "20260204.html"
-#~ msgid ""
-#~ "We are also releasing the first official version of our companion tool "
-#~ "for teachers: GCompris-teachers! You can find more information about it "
-#~ "on the <a href=\\\"https://gcompris.net/schools{{ suffix }}.html#gcompris-"
-#~ "teachers\\\">schools page</a>."
+#~ msgctxt "20260311.html"
+#~ msgid "It contains bug fixes and improvements on many activities."
 #~ msgstr ""
-#~ "Tiež vydávame prvú oficiálnu verziu nášho sprievodného nástroja pre "
-#~ "učiteľov: GCompris-teachers! Viac informácií nájdete na <a href=\\"
-#~ "\"https://gcompris.net/schools{{ suffix }}.html#gcompris-teachers\\"
-#~ "\">stránke pre školy</a>."
+#~ "Tiež obsahuje novú grafiku pre všetky aktivty na cvičenie pamäti a \\"
+#~ "\"Skladačka pre najmenších\\\"."
 
-#~ msgctxt "20260204.html"
-#~ msgid "This new version contains 197 activities, including 2 new ones:"
-#~ msgstr "Obsahuje 182 aktivít, vrátane 8 nových:"
-
-#~ msgctxt "20260204.html"
+#~ msgctxt "20260311.html"
 #~ msgid ""
-#~ "\\\"Drawing wheels\\\" is an activity for drawing using a gear rotating "
-#~ "in a cogwheel."
+#~ "You can find packages of this new version for GNU/Linux, Windows, "
+#~ "Android, and Raspberry Pi on the <a href=\\\"https://gcompris.net/"
+#~ "downloads{{ suffix }}.html\\\">download page</a>. Also this update will "
+#~ "soon be available in the Android Play store, the F-Droid repository and "
+#~ "the Windows store."
 #~ msgstr ""
-#~ "\\\"Kreslenie kolieskami\\\" je aktivita na kreslenie pomocou ozubeného "
-#~ "kolieska rotujúceho v ozubenom kolese."
+#~ "Ako obvykle, možete nájsť balíčky v tejto novej verzii pre GNU/Linux, "
+#~ "Windows, Android, Raspberry Pi a macOS na <a href=\\\"https://gcompris."
+#~ "net/downloads{{ suffix }}.html\\\">stránke sťahovania</a>. Táto "
+#~ "aktuálizácia bude čoskoro dostupná aj v Androidovom Obchode Play, v "
+#~ "repozitári F-Droidu a v Obchode Windows."
 
 #~ msgctxt "20260204.html"
 #~ msgid ""
@@ -1443,28 +1562,8 @@ msgstr "Stratégia"
 #~ "viditeľnou po odoslaní dátových sád z aplikácie GCompris-teachers."
 
 #~ msgctxt "20260204.html"
-#~ msgid "It also contains bug fixes and improvements on multiple activities."
-#~ msgstr ""
-#~ "Tiež obsahuje novú grafiku pre všetky aktivty na cvičenie pamäti a \\"
-#~ "\"Skladačka pre najmenších\\\"."
-
-#~ msgctxt "20260204.html"
 #~ msgid "We ship translations for two more languages: Kannada and Tamil."
 #~ msgstr "Dodávame preklady pre dva ďalšie jazyky: Kannadčinu a Tamilčinu."
-
-#~ msgctxt "20260204.html"
-#~ msgid ""
-#~ "You can find packages of this new version for GNU/Linux, Windows, Android "
-#~ "and Raspberry Pi on the <a href=\\\"https://gcompris.net/"
-#~ "downloads{{ suffix }}.html\\\">download page</a>. This update will also "
-#~ "be available soon in the Android Play store, the F-Droid repository and "
-#~ "the Windows store."
-#~ msgstr ""
-#~ "Ako obvykle, možete nájsť balíčky v tejto novej verzii pre GNU/Linux, "
-#~ "Windows, Android, Raspberry Pi a macOS na <a href=\\\"https://gcompris."
-#~ "net/downloads{{ suffix }}.html\\\">stránke sťahovania</a>. Táto "
-#~ "aktuálizácia bude čoskoro dostupná aj v Androidovom Obchode Play, v "
-#~ "repozitári F-Droidu a v Obchode Windows."
 
 #, fuzzy
 #~ msgctxt "20250521.html"

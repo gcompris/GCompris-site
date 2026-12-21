@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PROJECT VERSION\n"
 "Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
-"POT-Creation-Date: 2026-09-24 02:17+0000\n"
+"POT-Creation-Date: 2026-12-21 02:35+0000\n"
 "PO-Revision-Date: 2026-09-09 17:19+0200\n"
 "Last-Translator: Stefan Asserhäll <stefan.asserhall@gmail.com>\n"
 "Language-Team: Swedish <kde-i18n-doc@kde.org>\n"
@@ -19,65 +19,6 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "Generated-By: Babel 0.9.6\n"
 "X-Generator: Lokalize 26.08.0\n"
-
-# news title
-#. news title
-msgctxt "20260311.html"
-msgid "Release GCompris 26.1"
-msgstr "Utgivning av GCompris 26.1"
-
-#. paragraph
-msgctxt "20260311.html"
-msgid "Today we are releasing GCompris version 26.1."
-msgstr "Idag ger vi ut GCompris version 26.1."
-
-#. paragraph
-msgctxt "20260311.html"
-msgid "It contains bug fixes and improvements on many activities."
-msgstr "Den innehåller felrättningar och förbättringar för många aktiviteter."
-
-#. paragraph
-msgctxt "20260311.html"
-msgid "It is fully translated in the following languages:"
-msgstr "Den är fullständigt översatt på följande språk:"
-
-#. list item
-msgctxt "20260311.html"
-msgid "{{ oneLocale }}"
-msgstr "{{ oneLocale }}"
-
-#. paragraph
-msgctxt "20260311.html"
-msgid "It is also partially translated in the following languages:"
-msgstr "Den är också delvis översatt på följande språk:"
-
-#. The arguments are the language name and its percentage of completion. Keep
-#. the entries {{ oneLocale }} and {{ oneStatus }} as this, only move the %
-#. and/or reverse the order if needed for your locale.
-msgctxt "20260311.html"
-msgid "{{ oneLocale }} ({{ oneStatus }}%)"
-msgstr "{{ oneLocale }} ({{ oneStatus }}%)"
-
-# paragraph
-#. paragraph
-msgctxt "20260311.html"
-msgid ""
-"You can find packages of this new version for GNU/Linux, Windows, Android, "
-"and Raspberry Pi on the <a href=\\\"https://gcompris.net/"
-"downloads{{ suffix }}.html\\\">download page</a>. Also this update will soon "
-"be available in the Android Play store, the F-Droid repository and the "
-"Windows store."
-msgstr ""
-"Du kan hitta paket av den nya versionen för GNU/Linux, Windows, Android och "
-"Raspberry Pi på <a href=\\\"https://gcompris.net/downloads{{ suffix }}.html\\"
-"\">nerladdningssidan</a>. Dessutom kommer uppdateringen snart att vara "
-"tillgänglig i Android Play Store, F-Droid arkivet och Windows Store."
-
-# paragraph
-#. paragraph
-msgctxt "20260311.html"
-msgid "Thank you all, <br/>Timothée & Johnny"
-msgstr "Tack allesamman, <br/>Timothée och Johnny"
 
 # news title
 #. news title
@@ -135,6 +76,192 @@ msgstr ""
 # paragraph
 #. paragraph
 msgctxt "20260923.html"
+msgid "Thank you all, <br/>Timothée & Johnny"
+msgstr "Tack allesamman, <br/>Timothée och Johnny"
+
+# news title
+#. news title
+#, fuzzy
+#| msgctxt "20260311.html"
+#| msgid "Release GCompris 26.1"
+msgctxt "20270218.html"
+msgid "Release GCompris 27.0"
+msgstr "Utgivning av GCompris 26.1"
+
+#. paragraph
+#, fuzzy
+#| msgctxt "20260311.html"
+#| msgid "Today we are releasing GCompris version 26.1."
+msgctxt "20270218.html"
+msgid "Today we are releasing GCompris version 27.0."
+msgstr "Idag ger vi ut GCompris version 26.1."
+
+#. paragraph
+#, fuzzy
+#| msgctxt "20260204.html"
+#| msgid ""
+#| "We are also releasing the first official version of our companion tool "
+#| "for teachers: GCompris-teachers! You can find more information about it "
+#| "on the <a href=\\\"https://gcompris.net/schools{{ suffix }}.html#gcompris-"
+#| "teachers\\\">schools page</a>."
+msgctxt "20270218.html"
+msgid ""
+"We are also releasing the second major version of our companion tool for "
+"teachers: GCompris-teachers! You can find more information about it on the "
+"<a href=\\\"https://gcompris.net/schools{{ suffix }}.html#gcompris-teachers\\"
+"\">schools page</a>."
+msgstr ""
+"Vi ger också ut den första officiella versionen av vårt kompletterande "
+"verktyg för lärare: GCompris-teachers! Mer information om det finns på <a "
+"href=\\\"https://gcompris.net/schools{{ suffix }}.html#gcompris-teachers\\"
+"\">skolsidan</a>."
+
+#. paragraph
+#, fuzzy
+#| msgctxt "20260204.html"
+#| msgid "This new version contains 197 activities, including 2 new ones:"
+msgctxt "20270218.html"
+msgid "This new version contains 202 activities, including 5 new ones:"
+msgstr "Den nya versionen innehåller 197 aktiviteter, inklusive 2 nya:"
+
+#. list item
+#, fuzzy
+#| msgctxt "20260204.html"
+#| msgid ""
+#| "\\\"Drawing wheels\\\" is an activity for drawing using a gear rotating "
+#| "in a cogwheel."
+msgctxt "20270218.html"
+msgid ""
+"\\\"Compass\\\" is an activity for drawing using a compass to learn about "
+"circles and arcs."
+msgstr ""
+"\\\"Rita hjul\\\" är en aktivitet för att rita med användning av drev som "
+"roterar i ett kugghjul."
+
+#. list item
+msgctxt "20270218.html"
+msgid ""
+"\\\"Keyboard training\\\" is a simple activity to discover the keyboard and "
+"type the letter displayed."
+msgstr ""
+
+#. list item
+msgctxt "20270218.html"
+msgid ""
+"\\\"Peg solitaire\\\" is a board game where the goal is to only have one "
+"piece on the board at the end."
+msgstr ""
+
+#. list item
+msgctxt "20270218.html"
+msgid ""
+"\\\"Polygons\\\" is a geometry activity to learn about special polygons and "
+"draw them in a grid."
+msgstr ""
+
+#. list item
+msgctxt "20270218.html"
+msgid ""
+"\\\"Sixteen\\\" is a logic game where we need to reproduce the image by "
+"sliding rows and columns."
+msgstr ""
+
+#. paragraph
+#, fuzzy
+#| msgctxt "20260204.html"
+#| msgid "It also contains bug fixes and improvements on multiple activities."
+msgctxt "20270218.html"
+msgid "It also contains bug fixes and improvements on multiple activities."
+msgstr "Den innehåller felrättningar och förbättringar för flera aktiviteter."
+
+#. paragraph
+#, fuzzy
+#| msgctxt "20220121.html"
+#| msgid "Add bold tag for Keyboard controls line on path encoding activities."
+msgctxt "20270218.html"
+msgid "We added keyboard controls to multiple activities."
+msgstr ""
+"Lägg till fetstil för tangentbordskontrollrad vid vägkodningsaktiviteter."
+
+#. paragraph
+msgctxt "20270218.html"
+msgid ""
+"On the teachers tool, we added new editors and data visualisation for "
+"multiple activities, you can find the list in the <a href=\\\"https://invent."
+"kde.org/education/gcompris/-/wikis/Teacher-administration-tool#supported-"
+"activities\\\">wiki</a>."
+msgstr ""
+
+#. paragraph
+msgctxt "20270218.html"
+msgid ""
+"We also added the possibility to create and send sequences of activities/"
+"datasets to the clients."
+msgstr ""
+
+#. paragraph
+#, fuzzy
+#| msgctxt "20260311.html"
+#| msgid "It is fully translated in the following languages:"
+msgctxt "20270218.html"
+msgid "It is fully translated in the following languages:"
+msgstr "Den är fullständigt översatt på följande språk:"
+
+#. list item
+#, fuzzy
+#| msgctxt "20260311.html"
+#| msgid "{{ oneLocale }}"
+msgctxt "20270218.html"
+msgid "{{ oneLocale }}"
+msgstr "{{ oneLocale }}"
+
+#. paragraph
+#, fuzzy
+#| msgctxt "20260311.html"
+#| msgid "It is also partially translated in the following languages:"
+msgctxt "20270218.html"
+msgid "It is also partially translated in the following languages:"
+msgstr "Den är också delvis översatt på följande språk:"
+
+#. The arguments are the language name and its percentage of completion. Keep
+#. the entries {{ oneLocale }} and {{ oneStatus }} as this, only move the %
+#. and/or reverse the order if needed for your locale.
+#, fuzzy
+#| msgctxt "20260311.html"
+#| msgid "{{ oneLocale }} ({{ oneStatus }}%)"
+msgctxt "20270218.html"
+msgid "{{ oneLocale }} ({{ oneStatus }}%)"
+msgstr "{{ oneLocale }} ({{ oneStatus }}%)"
+
+# paragraph
+#. paragraph
+#, fuzzy
+#| msgctxt "20260204.html"
+#| msgid ""
+#| "You can find packages of this new version for GNU/Linux, Windows, Android "
+#| "and Raspberry Pi on the <a href=\\\"https://gcompris.net/"
+#| "downloads{{ suffix }}.html\\\">download page</a>. This update will also "
+#| "be available soon in the Android Play store, the F-Droid repository and "
+#| "the Windows store."
+msgctxt "20270218.html"
+msgid ""
+"You can find packages of this new version for GNU/Linux, Windows, Android "
+"and Raspberry Pi on the <a href=\\\"https://gcompris.net/"
+"downloads{{ suffix }}.html\\\">download page</a>. This update will also be "
+"available soon in the Android Play store, the F-Droid repository and the "
+"Windows store."
+msgstr ""
+"Du kan hitta paket av den nya versionen för GNU/Linux, Windows, Android, och "
+"Raspberry Pi på <a href=\\\"https://gcompris.net/downloads{{ suffix }}.html\\"
+"\">nerladdningssidan</a>. Uppdateringen kommer också snart att vara "
+"tillgänglig i Android Play Store, F-Droid arkivet och Windows Store."
+
+# paragraph
+#. paragraph
+#, fuzzy
+#| msgctxt "20260311.html"
+#| msgid "Thank you all, <br/>Timothée & Johnny"
+msgctxt "20270218.html"
 msgid "Thank you all, <br/>Timothée & Johnny"
 msgstr "Tack allesamman, <br/>Timothée och Johnny"
 
@@ -1418,29 +1545,25 @@ msgstr "Läsning"
 msgid "Strategy"
 msgstr "Strategi"
 
-#~ msgctxt "20260204.html"
-#~ msgid ""
-#~ "We are also releasing the first official version of our companion tool "
-#~ "for teachers: GCompris-teachers! You can find more information about it "
-#~ "on the <a href=\\\"https://gcompris.net/schools{{ suffix }}.html#gcompris-"
-#~ "teachers\\\">schools page</a>."
+#~ msgctxt "20260311.html"
+#~ msgid "It contains bug fixes and improvements on many activities."
 #~ msgstr ""
-#~ "Vi ger också ut den första officiella versionen av vårt kompletterande "
-#~ "verktyg för lärare: GCompris-teachers! Mer information om det finns på <a "
-#~ "href=\\\"https://gcompris.net/schools{{ suffix }}.html#gcompris-teachers\\"
-#~ "\">skolsidan</a>."
+#~ "Den innehåller felrättningar och förbättringar för många aktiviteter."
 
-#~ msgctxt "20260204.html"
-#~ msgid "This new version contains 197 activities, including 2 new ones:"
-#~ msgstr "Den nya versionen innehåller 197 aktiviteter, inklusive 2 nya:"
-
-#~ msgctxt "20260204.html"
+# paragraph
+#~ msgctxt "20260311.html"
 #~ msgid ""
-#~ "\\\"Drawing wheels\\\" is an activity for drawing using a gear rotating "
-#~ "in a cogwheel."
+#~ "You can find packages of this new version for GNU/Linux, Windows, "
+#~ "Android, and Raspberry Pi on the <a href=\\\"https://gcompris.net/"
+#~ "downloads{{ suffix }}.html\\\">download page</a>. Also this update will "
+#~ "soon be available in the Android Play store, the F-Droid repository and "
+#~ "the Windows store."
 #~ msgstr ""
-#~ "\\\"Rita hjul\\\" är en aktivitet för att rita med användning av drev som "
-#~ "roterar i ett kugghjul."
+#~ "Du kan hitta paket av den nya versionen för GNU/Linux, Windows, Android "
+#~ "och Raspberry Pi på <a href=\\\"https://gcompris.net/"
+#~ "downloads{{ suffix }}.html\\\">nerladdningssidan</a>. Dessutom kommer "
+#~ "uppdateringen snart att vara tillgänglig i Android Play Store, F-Droid "
+#~ "arkivet och Windows Store."
 
 #~ msgctxt "20260204.html"
 #~ msgid ""
@@ -1453,30 +1576,10 @@ msgstr "Strategi"
 #~ "har skickats från GCompris-teachers."
 
 #~ msgctxt "20260204.html"
-#~ msgid "It also contains bug fixes and improvements on multiple activities."
-#~ msgstr ""
-#~ "Den innehåller felrättningar och förbättringar för flera aktiviteter."
-
-#~ msgctxt "20260204.html"
 #~ msgid "We ship translations for two more languages: Kannada and Tamil."
 #~ msgstr ""
 #~ "Vi levererar översättningar för ytterligare två språk: kanaresiska och "
 #~ "tamil."
-
-# paragraph
-#~ msgctxt "20260204.html"
-#~ msgid ""
-#~ "You can find packages of this new version for GNU/Linux, Windows, Android "
-#~ "and Raspberry Pi on the <a href=\\\"https://gcompris.net/"
-#~ "downloads{{ suffix }}.html\\\">download page</a>. This update will also "
-#~ "be available soon in the Android Play store, the F-Droid repository and "
-#~ "the Windows store."
-#~ msgstr ""
-#~ "Du kan hitta paket av den nya versionen för GNU/Linux, Windows, Android, "
-#~ "och Raspberry Pi på <a href=\\\"https://gcompris.net/"
-#~ "downloads{{ suffix }}.html\\\">nerladdningssidan</a>. Uppdateringen "
-#~ "kommer också snart att vara tillgänglig i Android Play Store, F-Droid "
-#~ "arkivet och Windows Store."
 
 # news title
 #~ msgctxt "20250521.html"
@@ -1973,11 +2076,6 @@ msgstr "Strategi"
 #~ msgstr ""
 #~ "Rätta att aktiviteterna för att lära sig decimal fryses när man byter "
 #~ "nivåer."
-
-#~ msgctxt "20220121.html"
-#~ msgid "Add bold tag for Keyboard controls line on path encoding activities."
-#~ msgstr ""
-#~ "Lägg till fetstil för tangentbordskontrollrad vid vägkodningsaktiviteter."
 
 #~ msgctxt "20220121.html"
 #~ msgid ""

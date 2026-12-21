@@ -10,7 +10,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PROJECT VERSION\n"
 "Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
-"POT-Creation-Date: 2026-09-24 02:17+0000\n"
+"POT-Creation-Date: 2026-12-21 02:35+0000\n"
 "PO-Revision-Date: 2026-08-29 16:19+0200\n"
 "Last-Translator: Johnny Jazeix <jazeix@gmail.com>\n"
 "Language-Team: fr\n"
@@ -25,65 +25,6 @@ msgstr ""
 "X-Generator: Lokalize 26.08.0\n"
 "X-Qt-Contexts: true\n"
 "X-Text-Markup: html\n"
-
-#. news title
-msgctxt "20260311.html"
-msgid "Release GCompris 26.1"
-msgstr "Version 26.1 de GCompris"
-
-#. paragraph
-msgctxt "20260311.html"
-msgid "Today we are releasing GCompris version 26.1."
-msgstr "Nous publions aujourd'hui la version 26.1 de GCompris."
-
-#. paragraph
-msgctxt "20260311.html"
-msgid "It contains bug fixes and improvements on many activities."
-msgstr ""
-"Elle ajoute des nouvelles images et corrections de bogues dans de nombreuses "
-"activités."
-
-#. paragraph
-msgctxt "20260311.html"
-msgid "It is fully translated in the following languages:"
-msgstr "Cette version est entièrement traduite dans ces langues :"
-
-#. list item
-msgctxt "20260311.html"
-msgid "{{ oneLocale }}"
-msgstr "{{ oneLocale }}"
-
-#. paragraph
-msgctxt "20260311.html"
-msgid "It is also partially translated in the following languages:"
-msgstr "Elle est partiellement traduite dans ces langues :"
-
-#. The arguments are the language name and its percentage of completion. Keep
-#. the entries {{ oneLocale }} and {{ oneStatus }} as this, only move the %
-#. and/or reverse the order if needed for your locale.
-msgctxt "20260311.html"
-msgid "{{ oneLocale }} ({{ oneStatus }}%)"
-msgstr "{{ oneLocale }} ({{ oneStatus }} %)"
-
-#. paragraph
-msgctxt "20260311.html"
-msgid ""
-"You can find packages of this new version for GNU/Linux, Windows, Android, "
-"and Raspberry Pi on the <a href=\\\"https://gcompris.net/"
-"downloads{{ suffix }}.html\\\">download page</a>. Also this update will soon "
-"be available in the Android Play store, the F-Droid repository and the "
-"Windows store."
-msgstr ""
-"Vous pouvez trouver les paquets de cette nouvelle version pour GNU / Linux, "
-"Windows, Android, Raspberry Pi et macOS sur la <a href=\\\"https://gcompris."
-"net/downloads{{ suffix }}.html\\\">page de téléchargement</a>. Cette version "
-"sera également disponible très bientôt dans les boutiques « Android Play » "
-"et « Windows », ainsi dans le dépôt F-Droid."
-
-#. paragraph
-msgctxt "20260311.html"
-msgid "Thank you all, <br/>Timothée & Johnny"
-msgstr "Merci à vous tous et toutes, <br/>Timothée & Johnny"
 
 #. news title
 msgctxt "20260923.html"
@@ -141,6 +82,193 @@ msgstr ""
 
 #. paragraph
 msgctxt "20260923.html"
+msgid "Thank you all, <br/>Timothée & Johnny"
+msgstr "Merci à vous tous et toutes, <br/>Timothée & Johnny"
+
+#. news title
+#, fuzzy
+#| msgctxt "20260311.html"
+#| msgid "Release GCompris 26.1"
+msgctxt "20270218.html"
+msgid "Release GCompris 27.0"
+msgstr "Version 26.1 de GCompris"
+
+#. paragraph
+#, fuzzy
+#| msgctxt "20260311.html"
+#| msgid "Today we are releasing GCompris version 26.1."
+msgctxt "20270218.html"
+msgid "Today we are releasing GCompris version 27.0."
+msgstr "Nous publions aujourd'hui la version 26.1 de GCompris."
+
+#. paragraph
+#, fuzzy
+#| msgctxt "20260204.html"
+#| msgid ""
+#| "We are also releasing the first official version of our companion tool "
+#| "for teachers: GCompris-teachers! You can find more information about it "
+#| "on the <a href=\\\"https://gcompris.net/schools{{ suffix }}.html#gcompris-"
+#| "teachers\\\">schools page</a>."
+msgctxt "20270218.html"
+msgid ""
+"We are also releasing the second major version of our companion tool for "
+"teachers: GCompris-teachers! You can find more information about it on the "
+"<a href=\\\"https://gcompris.net/schools{{ suffix }}.html#gcompris-teachers\\"
+"\">schools page</a>."
+msgstr ""
+"Nous sortons également la première version officiel de notre outil "
+"d'accompagnement des enseignants : GCompris-teachers ! Vous pouvez trouver "
+"plus d'information sur cet outil dans la page <a href=\\\"https://gcompris."
+"net/schools{{ suffix }}.html#gcompris-teachers\\\">Écoles</a>."
+
+#. paragraph
+#, fuzzy
+#| msgctxt "20260204.html"
+#| msgid "This new version contains 197 activities, including 2 new ones:"
+msgctxt "20270218.html"
+msgid "This new version contains 202 activities, including 5 new ones:"
+msgstr "Cette version contient 197 activités, dont 2 nouvelles :"
+
+#. list item
+#, fuzzy
+#| msgctxt "20260204.html"
+#| msgid ""
+#| "\\\"Drawing wheels\\\" is an activity for drawing using a gear rotating "
+#| "in a cogwheel."
+msgctxt "20270218.html"
+msgid ""
+"\\\"Compass\\\" is an activity for drawing using a compass to learn about "
+"circles and arcs."
+msgstr ""
+"« Roues de dessin » est une activité d'art utilisant un engrenage dans une "
+"roue dentée pour tracer le dessin."
+
+#. list item
+msgctxt "20270218.html"
+msgid ""
+"\\\"Keyboard training\\\" is a simple activity to discover the keyboard and "
+"type the letter displayed."
+msgstr ""
+
+#. list item
+msgctxt "20270218.html"
+msgid ""
+"\\\"Peg solitaire\\\" is a board game where the goal is to only have one "
+"piece on the board at the end."
+msgstr ""
+
+#. list item
+msgctxt "20270218.html"
+msgid ""
+"\\\"Polygons\\\" is a geometry activity to learn about special polygons and "
+"draw them in a grid."
+msgstr ""
+
+#. list item
+msgctxt "20270218.html"
+msgid ""
+"\\\"Sixteen\\\" is a logic game where we need to reproduce the image by "
+"sliding rows and columns."
+msgstr ""
+
+#. paragraph
+#, fuzzy
+#| msgctxt "20260204.html"
+#| msgid "It also contains bug fixes and improvements on multiple activities."
+msgctxt "20270218.html"
+msgid "It also contains bug fixes and improvements on multiple activities."
+msgstr ""
+"Elle contient des corrections de bogues et des améliorations dans de "
+"nombreuses activités."
+
+#. paragraph
+#, fuzzy
+#| msgctxt "20220121.html"
+#| msgid "Add bold tag for Keyboard controls line on path encoding activities."
+msgctxt "20270218.html"
+msgid "We added keyboard controls to multiple activities."
+msgstr ""
+"Le texte d'aide pour afficher les contrôles clavier de l'activité « Encode "
+"le chemin » (et ses dérivés) est maintenant en gras."
+
+#. paragraph
+msgctxt "20270218.html"
+msgid ""
+"On the teachers tool, we added new editors and data visualisation for "
+"multiple activities, you can find the list in the <a href=\\\"https://invent."
+"kde.org/education/gcompris/-/wikis/Teacher-administration-tool#supported-"
+"activities\\\">wiki</a>."
+msgstr ""
+
+#. paragraph
+msgctxt "20270218.html"
+msgid ""
+"We also added the possibility to create and send sequences of activities/"
+"datasets to the clients."
+msgstr ""
+
+#. paragraph
+#, fuzzy
+#| msgctxt "20260311.html"
+#| msgid "It is fully translated in the following languages:"
+msgctxt "20270218.html"
+msgid "It is fully translated in the following languages:"
+msgstr "Cette version est entièrement traduite dans ces langues :"
+
+#. list item
+#, fuzzy
+#| msgctxt "20260311.html"
+#| msgid "{{ oneLocale }}"
+msgctxt "20270218.html"
+msgid "{{ oneLocale }}"
+msgstr "{{ oneLocale }}"
+
+#. paragraph
+#, fuzzy
+#| msgctxt "20260311.html"
+#| msgid "It is also partially translated in the following languages:"
+msgctxt "20270218.html"
+msgid "It is also partially translated in the following languages:"
+msgstr "Elle est partiellement traduite dans ces langues :"
+
+#. The arguments are the language name and its percentage of completion. Keep
+#. the entries {{ oneLocale }} and {{ oneStatus }} as this, only move the %
+#. and/or reverse the order if needed for your locale.
+#, fuzzy
+#| msgctxt "20260311.html"
+#| msgid "{{ oneLocale }} ({{ oneStatus }}%)"
+msgctxt "20270218.html"
+msgid "{{ oneLocale }} ({{ oneStatus }}%)"
+msgstr "{{ oneLocale }} ({{ oneStatus }} %)"
+
+#. paragraph
+#, fuzzy
+#| msgctxt "20260204.html"
+#| msgid ""
+#| "You can find packages of this new version for GNU/Linux, Windows, Android "
+#| "and Raspberry Pi on the <a href=\\\"https://gcompris.net/"
+#| "downloads{{ suffix }}.html\\\">download page</a>. This update will also "
+#| "be available soon in the Android Play store, the F-Droid repository and "
+#| "the Windows store."
+msgctxt "20270218.html"
+msgid ""
+"You can find packages of this new version for GNU/Linux, Windows, Android "
+"and Raspberry Pi on the <a href=\\\"https://gcompris.net/"
+"downloads{{ suffix }}.html\\\">download page</a>. This update will also be "
+"available soon in the Android Play store, the F-Droid repository and the "
+"Windows store."
+msgstr ""
+"Vous pouvez trouver les paquets de cette nouvelle version pour GNU / Linux, "
+"Windows, Android et Raspberry Pi sur la <a href=\\\"https://gcompris.net/"
+"downloads{{ suffix }}.html\\\">page de téléchargement</a>. Cette version "
+"sera également disponible très bientôt dans les boutiques « Android Play » "
+"et « Windows », ainsi dans le dépôt de F-Droid."
+
+#. paragraph
+#, fuzzy
+#| msgctxt "20260311.html"
+#| msgid "Thank you all, <br/>Timothée & Johnny"
+msgctxt "20270218.html"
 msgid "Thank you all, <br/>Timothée & Johnny"
 msgstr "Merci à vous tous et toutes, <br/>Timothée & Johnny"
 
@@ -1454,29 +1582,25 @@ msgstr "Lecture"
 msgid "Strategy"
 msgstr "Stratégie"
 
-#~ msgctxt "20260204.html"
-#~ msgid ""
-#~ "We are also releasing the first official version of our companion tool "
-#~ "for teachers: GCompris-teachers! You can find more information about it "
-#~ "on the <a href=\\\"https://gcompris.net/schools{{ suffix }}.html#gcompris-"
-#~ "teachers\\\">schools page</a>."
+#~ msgctxt "20260311.html"
+#~ msgid "It contains bug fixes and improvements on many activities."
 #~ msgstr ""
-#~ "Nous sortons également la première version officiel de notre outil "
-#~ "d'accompagnement des enseignants : GCompris-teachers ! Vous pouvez "
-#~ "trouver plus d'information sur cet outil dans la page <a href=\\\"https://"
-#~ "gcompris.net/schools{{ suffix }}.html#gcompris-teachers\\\">Écoles</a>."
+#~ "Elle ajoute des nouvelles images et corrections de bogues dans de "
+#~ "nombreuses activités."
 
-#~ msgctxt "20260204.html"
-#~ msgid "This new version contains 197 activities, including 2 new ones:"
-#~ msgstr "Cette version contient 197 activités, dont 2 nouvelles :"
-
-#~ msgctxt "20260204.html"
+#~ msgctxt "20260311.html"
 #~ msgid ""
-#~ "\\\"Drawing wheels\\\" is an activity for drawing using a gear rotating "
-#~ "in a cogwheel."
+#~ "You can find packages of this new version for GNU/Linux, Windows, "
+#~ "Android, and Raspberry Pi on the <a href=\\\"https://gcompris.net/"
+#~ "downloads{{ suffix }}.html\\\">download page</a>. Also this update will "
+#~ "soon be available in the Android Play store, the F-Droid repository and "
+#~ "the Windows store."
 #~ msgstr ""
-#~ "« Roues de dessin » est une activité d'art utilisant un engrenage dans "
-#~ "une roue dentée pour tracer le dessin."
+#~ "Vous pouvez trouver les paquets de cette nouvelle version pour GNU / "
+#~ "Linux, Windows, Android, Raspberry Pi et macOS sur la <a href=\\\"https://"
+#~ "gcompris.net/downloads{{ suffix }}.html\\\">page de téléchargement</a>. "
+#~ "Cette version sera également disponible très bientôt dans les boutiques "
+#~ "« Android Play » et « Windows », ainsi dans le dépôt F-Droid."
 
 #~ msgctxt "20260204.html"
 #~ msgid ""
@@ -1489,29 +1613,9 @@ msgstr "Stratégie"
 #~ "envoyé depuis GCompris-teachers."
 
 #~ msgctxt "20260204.html"
-#~ msgid "It also contains bug fixes and improvements on multiple activities."
-#~ msgstr ""
-#~ "Elle contient des corrections de bogues et des améliorations dans de "
-#~ "nombreuses activités."
-
-#~ msgctxt "20260204.html"
 #~ msgid "We ship translations for two more languages: Kannada and Tamil."
 #~ msgstr ""
 #~ "Cette version ajoute deux nouvelle langues : le Kannada et le Tamoul."
-
-#~ msgctxt "20260204.html"
-#~ msgid ""
-#~ "You can find packages of this new version for GNU/Linux, Windows, Android "
-#~ "and Raspberry Pi on the <a href=\\\"https://gcompris.net/"
-#~ "downloads{{ suffix }}.html\\\">download page</a>. This update will also "
-#~ "be available soon in the Android Play store, the F-Droid repository and "
-#~ "the Windows store."
-#~ msgstr ""
-#~ "Vous pouvez trouver les paquets de cette nouvelle version pour GNU / "
-#~ "Linux, Windows, Android et Raspberry Pi sur la <a href=\\\"https://"
-#~ "gcompris.net/downloads{{ suffix }}.html\\\">page de téléchargement</a>. "
-#~ "Cette version sera également disponible très bientôt dans les boutiques "
-#~ "« Android Play » et « Windows », ainsi dans le dépôt de F-Droid."
 
 #~ msgctxt "20250521.html"
 #~ msgid "Release GCompris 25.1 and 4.3.1"
@@ -2136,12 +2240,6 @@ msgstr "Stratégie"
 #~ msgstr ""
 #~ "Correction d'un plantage (freeze) dans les activités pour apprendre les "
 #~ "« nombres décimaux » lors d'un changement de niveau."
-
-#~ msgctxt "20220121.html"
-#~ msgid "Add bold tag for Keyboard controls line on path encoding activities."
-#~ msgstr ""
-#~ "Le texte d'aide pour afficher les contrôles clavier de l'activité "
-#~ "« Encode le chemin » (et ses dérivés) est maintenant en gras."
 
 #~ msgctxt "20220121.html"
 #~ msgid ""

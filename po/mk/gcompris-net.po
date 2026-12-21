@@ -4,7 +4,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PROJECT VERSION\n"
 "Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
-"POT-Creation-Date: 2026-09-24 02:17+0000\n"
+"POT-Creation-Date: 2026-12-21 02:35+0000\n"
 "PO-Revision-Date: 2021-12-17 22:08+0200\n"
 "Last-Translator: Sofre <garevskisofre@gmail.com>\n"
 "Language-Team: Macedonian translation team\n"
@@ -18,83 +18,6 @@ msgstr ""
 "X-Accelerator-Marker: &\n"
 "X-Text-Markup: kde4\n"
 "X-Project-Style: mozilla\n"
-
-#. news title
-#, fuzzy
-#| msgctxt "20211217.html"
-#| msgid "Release GCompris 2.0"
-msgctxt "20260311.html"
-msgid "Release GCompris 26.1"
-msgstr "Издание на Жикомпри 2.0"
-
-#. paragraph
-#, fuzzy
-#| msgctxt "20210321.html"
-#| msgid ""
-#| "Hi,<br />\\nWe are pleased to announce the release of GCompris version "
-#| "1.1."
-msgctxt "20260311.html"
-msgid "Today we are releasing GCompris version 26.1."
-msgstr ""
-"Здраво,<br />\\nСо задоволство го најавуваме објавувањето на верзијата 1.1 "
-"на Жикомпри."
-
-#. paragraph
-msgctxt "20260311.html"
-msgid "It contains bug fixes and improvements on many activities."
-msgstr ""
-
-#. paragraph
-msgctxt "20260311.html"
-msgid "It is fully translated in the following languages:"
-msgstr ""
-
-#. list item
-msgctxt "20260311.html"
-msgid "{{ oneLocale }}"
-msgstr ""
-
-#. paragraph
-msgctxt "20260311.html"
-msgid "It is also partially translated in the following languages:"
-msgstr ""
-
-#. The arguments are the language name and its percentage of completion. Keep
-#. the entries {{ oneLocale }} and {{ oneStatus }} as this, only move the %
-#. and/or reverse the order if needed for your locale.
-msgctxt "20260311.html"
-msgid "{{ oneLocale }} ({{ oneStatus }}%)"
-msgstr ""
-
-#. paragraph
-#, fuzzy
-#| msgctxt "20211217.html"
-#| msgid ""
-#| "As usual you can find packages of this new version for GNU/Linux, "
-#| "Windows, Android, Raspberry Pi and macOS on the <a href=\\\"https://"
-#| "gcompris.net/downloads{{ suffix }}.html\\\">download page</a>. This "
-#| "update will also be available soon in the Android Play store, the F-Droid "
-#| "repository and the Windows store."
-msgctxt "20260311.html"
-msgid ""
-"You can find packages of this new version for GNU/Linux, Windows, Android, "
-"and Raspberry Pi on the <a href=\\\"https://gcompris.net/"
-"downloads{{ suffix }}.html\\\">download page</a>. Also this update will soon "
-"be available in the Android Play store, the F-Droid repository and the "
-"Windows store."
-msgstr ""
-"Пакетите од оваа нова верзија за GNU/Linux, Windows и MacOS можете да ги "
-"најдете на <a href=\\\"https://gcompris.net/downloads{{ suffix }}.html\\"
-"\">страната за преземање</a>. Ова ажурирање наскоро ќе биде достапно во "
-"продавницата Android Play, складиштето F-Droid и продавницата Windows."
-
-#. paragraph
-#, fuzzy
-#| msgctxt "20210321.html"
-#| msgid "Thank you all, <br/>\\nTimothée & Johnny"
-msgctxt "20260311.html"
-msgid "Thank you all, <br/>Timothée & Johnny"
-msgstr "Ви благодариме на сите, <br/>\\nTimothée & Johnny"
 
 #. news title
 #, fuzzy
@@ -170,6 +93,153 @@ msgstr ""
 #| msgctxt "20210321.html"
 #| msgid "Thank you all, <br/>\\nTimothée & Johnny"
 msgctxt "20260923.html"
+msgid "Thank you all, <br/>Timothée & Johnny"
+msgstr "Ви благодариме на сите, <br/>\\nTimothée & Johnny"
+
+#. news title
+#, fuzzy
+#| msgctxt "20211217.html"
+#| msgid "Release GCompris 2.0"
+msgctxt "20270218.html"
+msgid "Release GCompris 27.0"
+msgstr "Издание на Жикомпри 2.0"
+
+#. paragraph
+#, fuzzy
+#| msgctxt "20210321.html"
+#| msgid ""
+#| "Hi,<br />\\nWe are pleased to announce the release of GCompris version "
+#| "1.1."
+msgctxt "20270218.html"
+msgid "Today we are releasing GCompris version 27.0."
+msgstr ""
+"Здраво,<br />\\nСо задоволство го најавуваме објавувањето на верзијата 1.1 "
+"на Жикомпри."
+
+#. paragraph
+msgctxt "20270218.html"
+msgid ""
+"We are also releasing the second major version of our companion tool for "
+"teachers: GCompris-teachers! You can find more information about it on the "
+"<a href=\\\"https://gcompris.net/schools{{ suffix }}.html#gcompris-teachers\\"
+"\">schools page</a>."
+msgstr ""
+
+#. paragraph
+msgctxt "20270218.html"
+msgid "This new version contains 202 activities, including 5 new ones:"
+msgstr ""
+
+#. list item
+msgctxt "20270218.html"
+msgid ""
+"\\\"Compass\\\" is an activity for drawing using a compass to learn about "
+"circles and arcs."
+msgstr ""
+
+#. list item
+msgctxt "20270218.html"
+msgid ""
+"\\\"Keyboard training\\\" is a simple activity to discover the keyboard and "
+"type the letter displayed."
+msgstr ""
+
+#. list item
+msgctxt "20270218.html"
+msgid ""
+"\\\"Peg solitaire\\\" is a board game where the goal is to only have one "
+"piece on the board at the end."
+msgstr ""
+
+#. list item
+msgctxt "20270218.html"
+msgid ""
+"\\\"Polygons\\\" is a geometry activity to learn about special polygons and "
+"draw them in a grid."
+msgstr ""
+
+#. list item
+msgctxt "20270218.html"
+msgid ""
+"\\\"Sixteen\\\" is a logic game where we need to reproduce the image by "
+"sliding rows and columns."
+msgstr ""
+
+#. paragraph
+msgctxt "20270218.html"
+msgid "It also contains bug fixes and improvements on multiple activities."
+msgstr ""
+
+#. paragraph
+msgctxt "20270218.html"
+msgid "We added keyboard controls to multiple activities."
+msgstr ""
+
+#. paragraph
+msgctxt "20270218.html"
+msgid ""
+"On the teachers tool, we added new editors and data visualisation for "
+"multiple activities, you can find the list in the <a href=\\\"https://invent."
+"kde.org/education/gcompris/-/wikis/Teacher-administration-tool#supported-"
+"activities\\\">wiki</a>."
+msgstr ""
+
+#. paragraph
+msgctxt "20270218.html"
+msgid ""
+"We also added the possibility to create and send sequences of activities/"
+"datasets to the clients."
+msgstr ""
+
+#. paragraph
+msgctxt "20270218.html"
+msgid "It is fully translated in the following languages:"
+msgstr ""
+
+#. list item
+msgctxt "20270218.html"
+msgid "{{ oneLocale }}"
+msgstr ""
+
+#. paragraph
+msgctxt "20270218.html"
+msgid "It is also partially translated in the following languages:"
+msgstr ""
+
+#. The arguments are the language name and its percentage of completion. Keep
+#. the entries {{ oneLocale }} and {{ oneStatus }} as this, only move the %
+#. and/or reverse the order if needed for your locale.
+msgctxt "20270218.html"
+msgid "{{ oneLocale }} ({{ oneStatus }}%)"
+msgstr ""
+
+#. paragraph
+#, fuzzy
+#| msgctxt "20211217.html"
+#| msgid ""
+#| "As usual you can find packages of this new version for GNU/Linux, "
+#| "Windows, Android, Raspberry Pi and macOS on the <a href=\\\"https://"
+#| "gcompris.net/downloads{{ suffix }}.html\\\">download page</a>. This "
+#| "update will also be available soon in the Android Play store, the F-Droid "
+#| "repository and the Windows store."
+msgctxt "20270218.html"
+msgid ""
+"You can find packages of this new version for GNU/Linux, Windows, Android "
+"and Raspberry Pi on the <a href=\\\"https://gcompris.net/"
+"downloads{{ suffix }}.html\\\">download page</a>. This update will also be "
+"available soon in the Android Play store, the F-Droid repository and the "
+"Windows store."
+msgstr ""
+"Пакетите од оваа нова верзија за GNU/Linux, Windows и MacOS можете да ги "
+"најдете на <a href=\\\"https://gcompris.net/downloads{{ suffix }}.html\\"
+"\">страната за преземање</a>. Ова ажурирање наскоро ќе биде достапно во "
+"продавницата Android Play, складиштето F-Droid и продавницата Windows."
+
+#. paragraph
+#, fuzzy
+#| msgctxt "20210321.html"
+#| msgid "Thank you all, <br/>\\nTimothée & Johnny"
+msgctxt "20270218.html"
 msgid "Thank you all, <br/>Timothée & Johnny"
 msgstr "Ви благодариме на сите, <br/>\\nTimothée & Johnny"
 
@@ -1410,12 +1480,12 @@ msgstr ""
 #~| "gcompris.net/downloads{{ suffix }}.html\\\">download page</a>. This "
 #~| "update will also be available soon in the Android Play store, the F-"
 #~| "Droid repository and the Windows store."
-#~ msgctxt "20260204.html"
+#~ msgctxt "20260311.html"
 #~ msgid ""
-#~ "You can find packages of this new version for GNU/Linux, Windows, Android "
-#~ "and Raspberry Pi on the <a href=\\\"https://gcompris.net/"
-#~ "downloads{{ suffix }}.html\\\">download page</a>. This update will also "
-#~ "be available soon in the Android Play store, the F-Droid repository and "
+#~ "You can find packages of this new version for GNU/Linux, Windows, "
+#~ "Android, and Raspberry Pi on the <a href=\\\"https://gcompris.net/"
+#~ "downloads{{ suffix }}.html\\\">download page</a>. Also this update will "
+#~ "soon be available in the Android Play store, the F-Droid repository and "
 #~ "the Windows store."
 #~ msgstr ""
 #~ "Пакетите од оваа нова верзија за GNU/Linux, Windows и MacOS можете да ги "
