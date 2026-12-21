@@ -10,8 +10,8 @@ msgstr ""
 "Project-Id-Version: PROJECT VERSION\n"
 "Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
 "POT-Creation-Date: 2026-12-21 02:35+0000\n"
-"PO-Revision-Date: 2026-09-27 08:58+0200\n"
-"Last-Translator: Timo <animtim@gmail.com>\n"
+"PO-Revision-Date: 2026-12-21 07:55+0200\n"
+"Last-Translator: Alexander Yavorsky <kekcuha@gmail.com>\n"
 "Language-Team: Russian <kde-i18n-doc@kde.org>\n"
 "Language: ru\n"
 "MIME-Version: 1.0\n"
@@ -81,20 +81,14 @@ msgstr "Спасибо всем, <br/>Timothée и Johnny"
 
 # news title
 #. news title
-#, fuzzy
-#| msgctxt "20260311.html"
-#| msgid "Release GCompris 26.1"
 msgctxt "20270218.html"
 msgid "Release GCompris 27.0"
-msgstr "Выпуск GCompris 26.1"
+msgstr "Выпуск GCompris 27.0"
 
 #. paragraph
-#, fuzzy
-#| msgctxt "20260311.html"
-#| msgid "Today we are releasing GCompris version 26.1."
 msgctxt "20270218.html"
 msgid "Today we are releasing GCompris version 27.0."
-msgstr "Сегодня мы выпускаем GCompris версии 26.1."
+msgstr "Сегодня мы выпускаем GCompris версии 27.0."
 
 #. paragraph
 msgctxt "20270218.html"
@@ -104,11 +98,15 @@ msgid ""
 "<a href=\\\"https://gcompris.net/schools{{ suffix }}.html#gcompris-teachers\\"
 "\">schools page</a>."
 msgstr ""
+"Также мы выпускаем вторую основную версию нашего вспомогательного приложения "
+"для учителей — GCompris-teachers! Подробнее о нём рассказано на <a href=\\"
+"\"https://gcompris.net/schools{{ suffix }}.html#gcompris-teachers\\"
+"\">странице для школ</a>."
 
 #. paragraph
 msgctxt "20270218.html"
 msgid "This new version contains 202 activities, including 5 new ones:"
-msgstr ""
+msgstr "Эта новая версия содержит 202 задания, в том числе 5 новых:"
 
 #. list item
 msgctxt "20270218.html"
@@ -116,6 +114,8 @@ msgid ""
 "\\\"Compass\\\" is an activity for drawing using a compass to learn about "
 "circles and arcs."
 msgstr ""
+"«Циркуль» — задание на рисование циркулем, знакомящее с окружностями и "
+"дугами."
 
 #. list item
 msgctxt "20270218.html"
@@ -123,6 +123,8 @@ msgid ""
 "\\\"Keyboard training\\\" is a simple activity to discover the keyboard and "
 "type the letter displayed."
 msgstr ""
+"«Тренировка навыков работы с клавиатурой» — простое задание для знакомства с "
+"клавиатурой: нужно ввести показанную букву."
 
 #. list item
 msgctxt "20270218.html"
@@ -130,6 +132,8 @@ msgid ""
 "\\\"Peg solitaire\\\" is a board game where the goal is to only have one "
 "piece on the board at the end."
 msgstr ""
+"«Игра в колышки» — настольная игра, цель которой — оставить в конце на доске "
+"только одну фишку."
 
 #. list item
 msgctxt "20270218.html"
@@ -137,6 +141,8 @@ msgid ""
 "\\\"Polygons\\\" is a geometry activity to learn about special polygons and "
 "draw them in a grid."
 msgstr ""
+"«Многоугольники» — задание по геометрии, знакомящее с особыми "
+"многоугольниками и их рисованием на сетке."
 
 #. list item
 msgctxt "20270218.html"
@@ -144,19 +150,18 @@ msgid ""
 "\\\"Sixteen\\\" is a logic game where we need to reproduce the image by "
 "sliding rows and columns."
 msgstr ""
+"«Шестнашки» — логическая игра, в которой нужно восстановить изображение, "
+"сдвигая строки и столбцы."
 
 #. paragraph
-#, fuzzy
-#| msgctxt "20260311.html"
-#| msgid "It contains bug fixes and improvements on many activities."
 msgctxt "20270218.html"
 msgid "It also contains bug fixes and improvements on multiple activities."
-msgstr "Он содержит исправления ошибок и улучшения во многих заданиях."
+msgstr "Также в ней исправлены ошибки и улучшены многие задания."
 
 #. paragraph
 msgctxt "20270218.html"
 msgid "We added keyboard controls to multiple activities."
-msgstr ""
+msgstr "Во многие задания добавлено управление с клавиатуры."
 
 #. paragraph
 msgctxt "20270218.html"
@@ -166,6 +171,10 @@ msgid ""
 "kde.org/education/gcompris/-/wikis/Teacher-administration-tool#supported-"
 "activities\\\">wiki</a>."
 msgstr ""
+"В приложение для учителей добавлены новые редакторы и визуализация данных "
+"для многих заданий; их список приведён в <a href=\\\"https://invent.kde.org/"
+"education/gcompris/-/wikis/Teacher-administration-tool#supported-activities\\"
+"\">вики</a>."
 
 #. paragraph
 msgctxt "20270218.html"
@@ -173,27 +182,20 @@ msgid ""
 "We also added the possibility to create and send sequences of activities/"
 "datasets to the clients."
 msgstr ""
+"Также добавлена возможность создавать последовательности заданий и наборов "
+"данных и отправлять их на клиентские устройства."
 
 #. paragraph
-#, fuzzy
-#| msgctxt "20260311.html"
-#| msgid "It is fully translated in the following languages:"
 msgctxt "20270218.html"
 msgid "It is fully translated in the following languages:"
 msgstr "Он полностью переведён на следующие языки:"
 
 #. list item
-#, fuzzy
-#| msgctxt "20260311.html"
-#| msgid "{{ oneLocale }}"
 msgctxt "20270218.html"
 msgid "{{ oneLocale }}"
 msgstr "{{ oneLocale }}"
 
 #. paragraph
-#, fuzzy
-#| msgctxt "20260311.html"
-#| msgid "It is also partially translated in the following languages:"
 msgctxt "20270218.html"
 msgid "It is also partially translated in the following languages:"
 msgstr "Также он частично переведён на следующие языки:"
@@ -201,22 +203,11 @@ msgstr "Также он частично переведён на следующ�
 #. The arguments are the language name and its percentage of completion. Keep
 #. the entries {{ oneLocale }} and {{ oneStatus }} as this, only move the %
 #. and/or reverse the order if needed for your locale.
-#, fuzzy
-#| msgctxt "20260311.html"
-#| msgid "{{ oneLocale }} ({{ oneStatus }}%)"
 msgctxt "20270218.html"
 msgid "{{ oneLocale }} ({{ oneStatus }}%)"
 msgstr "{{ oneLocale }} ({{ oneStatus }}%)"
 
 #. paragraph
-#, fuzzy
-#| msgctxt "20260311.html"
-#| msgid ""
-#| "You can find packages of this new version for GNU/Linux, Windows, "
-#| "Android, and Raspberry Pi on the <a href=\\\"https://gcompris.net/"
-#| "downloads{{ suffix }}.html\\\">download page</a>. Also this update will "
-#| "soon be available in the Android Play store, the F-Droid repository and "
-#| "the Windows store."
 msgctxt "20270218.html"
 msgid ""
 "You can find packages of this new version for GNU/Linux, Windows, Android "
@@ -231,9 +222,6 @@ msgstr ""
 "Android Play Store, репозитории F-Droid и Windows Store."
 
 #. paragraph
-#, fuzzy
-#| msgctxt "20260311.html"
-#| msgid "Thank you all, <br/>Timothée & Johnny"
 msgctxt "20270218.html"
 msgid "Thank you all, <br/>Timothée & Johnny"
 msgstr "Спасибо всем, <br/>Timothée и Johnny"
