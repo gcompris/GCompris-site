@@ -10,7 +10,7 @@ msgstr ""
 "Project-Id-Version: PROJECT VERSION\n"
 "Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
 "POT-Creation-Date: 2026-12-21 02:35+0000\n"
-"PO-Revision-Date: 2026-09-09 12:39+0200\n"
+"PO-Revision-Date: 2026-12-21 14:35+0100\n"
 "Last-Translator: Freek de Kruijf <freekdekruijf@kde.nl>\n"
 "Language-Team: \n"
 "Language: nl\n"
@@ -19,7 +19,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "Generated-By: Babel 0.9.6\n"
-"X-Generator: Lokalize 26.08.0\n"
+"X-Generator: Lokalize 26.12.0\n"
 
 # news title
 #. news title
@@ -83,29 +83,16 @@ msgstr "Allen hartelijk dank, <br/>Timothée & Johnny"
 
 # news title
 #. news title
-#, fuzzy
-#| msgctxt "20260311.html"
-#| msgid "Release GCompris 26.1"
 msgctxt "20270218.html"
 msgid "Release GCompris 27.0"
-msgstr "Release GCompris 26.1"
+msgstr "Uitgave GCompris 27.0"
 
 #. paragraph
-#, fuzzy
-#| msgctxt "20260311.html"
-#| msgid "Today we are releasing GCompris version 26.1."
 msgctxt "20270218.html"
 msgid "Today we are releasing GCompris version 27.0."
-msgstr "Today we are releasing GCompris version 26.1."
+msgstr "Vandaag geven we GCompris versie 27.0 uit."
 
 #. paragraph
-#, fuzzy
-#| msgctxt "20260204.html"
-#| msgid ""
-#| "We are also releasing the first official version of our companion tool "
-#| "for teachers: GCompris-teachers! You can find more information about it "
-#| "on the <a href=\\\"https://gcompris.net/schools{{ suffix }}.html#gcompris-"
-#| "teachers\\\">schools page</a>."
 msgctxt "20270218.html"
 msgid ""
 "We are also releasing the second major version of our companion tool for "
@@ -113,32 +100,24 @@ msgid ""
 "<a href=\\\"https://gcompris.net/schools{{ suffix }}.html#gcompris-teachers\\"
 "\">schools page</a>."
 msgstr ""
-"We geven ook de eerste officiële versie van onze bijbehorend hulpmiddel voor "
+"We geven ook de tweede hoofdversie van onze bijbehorend hulpmiddel voor "
 "docenten uit: GCompris-docenten! U kunt meer informatie hierover vinden op "
 "de <a href=\\\"https://gcompris.net/schools{{ suffix }}.html#gcompris-"
 "teachers\\\">scholenpagina</a>."
 
 #. paragraph
-#, fuzzy
-#| msgctxt "20260204.html"
-#| msgid "This new version contains 197 activities, including 2 new ones:"
 msgctxt "20270218.html"
 msgid "This new version contains 202 activities, including 5 new ones:"
-msgstr "Het nieuwe versie bevat 197 activiteiten, inclusief 2 nieuwe:"
+msgstr "Het nieuwe versie bevat 202 activiteiten, inclusief 5 nieuwe:"
 
 #. list item
-#, fuzzy
-#| msgctxt "20260204.html"
-#| msgid ""
-#| "\\\"Drawing wheels\\\" is an activity for drawing using a gear rotating "
-#| "in a cogwheel."
 msgctxt "20270218.html"
 msgid ""
 "\\\"Compass\\\" is an activity for drawing using a compass to learn about "
 "circles and arcs."
 msgstr ""
-"\\\"Wielen tekenen\\\" is een activiteit voor tekenen met een tandwiel die "
-"draait in een raderwerk."
+"\\\"Passer\\\" is een activiteit voor tekenen met een passer om iets te "
+"weten te komen over cirkels en hoeken."
 
 #. list item
 msgctxt "20270218.html"
@@ -146,6 +125,8 @@ msgid ""
 "\\\"Keyboard training\\\" is a simple activity to discover the keyboard and "
 "type the letter displayed."
 msgstr ""
+"\\\"Toetsenbordtraining\\\" is een eenvoudige activiteit om het toetsenbord "
+"te ontdekken en de getoonde letter te typen."
 
 #. list item
 msgctxt "20270218.html"
@@ -153,6 +134,8 @@ msgid ""
 "\\\"Peg solitaire\\\" is a board game where the goal is to only have one "
 "piece on the board at the end."
 msgstr ""
+"\\\"Pinnenspel\\\" is een bordspel waarbij het de bedoeling is dat er aan "
+"het einde nog slechts één pin op het bord overblijft."
 
 #. list item
 msgctxt "20270218.html"
@@ -160,6 +143,8 @@ msgid ""
 "\\\"Polygons\\\" is a geometry activity to learn about special polygons and "
 "draw them in a grid."
 msgstr ""
+"\\\"Veelhoeken\\\" is een meetkundeactiviteit om meer te leren over "
+"bijzondere veelhoeken en deze in een raster te tekenen."
 
 #. list item
 msgctxt "20270218.html"
@@ -167,24 +152,19 @@ msgid ""
 "\\\"Sixteen\\\" is a logic game where we need to reproduce the image by "
 "sliding rows and columns."
 msgstr ""
+"\\\"Zestien\\\" is een logicaspel waarbij we de afbeelding moeten "
+"reconstrueren door rijen en kolommen te verschuiven."
 
 #. paragraph
-#, fuzzy
-#| msgctxt "20260204.html"
-#| msgid "It also contains bug fixes and improvements on multiple activities."
 msgctxt "20270218.html"
 msgid "It also contains bug fixes and improvements on multiple activities."
 msgstr ""
 "Het bevat ook reparaties van bugs en verbeteringen op meerdere activiteiten."
 
 #. paragraph
-#, fuzzy
-#| msgctxt "20220121.html"
-#| msgid "Add bold tag for Keyboard controls line on path encoding activities."
 msgctxt "20270218.html"
 msgid "We added keyboard controls to multiple activities."
-msgstr ""
-"Tag voor vet in toetsenbordbesturingsregel op coderingsactiviteiten van pad."
+msgstr "We hebben toetsenbordbesturing toegevoegd op meerdere activiteiten."
 
 #. paragraph
 msgctxt "20270218.html"
@@ -194,6 +174,10 @@ msgid ""
 "kde.org/education/gcompris/-/wikis/Teacher-administration-tool#supported-"
 "activities\\\">wiki</a>."
 msgstr ""
+"Aan de docentenhulpprogramma hebben we nieuwe bewerkers en "
+"gegevensvisualisaties toegevoegd voor diverse activiteiten; de lijst is te "
+"vinden in de <a href=\\\"https://invent.kde.org/education/gcompris/-/wikis/"
+"Teacher-administration-tool#supported-activities\\\">wiki</a>."
 
 #. paragraph
 msgctxt "20270218.html"
@@ -201,27 +185,20 @@ msgid ""
 "We also added the possibility to create and send sequences of activities/"
 "datasets to the clients."
 msgstr ""
+"We hebben tevens de mogelijkheid toegevoegd om reeksen activiteiten/"
+"gegevenssets aan te maken en naar cliënten te versturen."
 
 #. paragraph
-#, fuzzy
-#| msgctxt "20260311.html"
-#| msgid "It is fully translated in the following languages:"
 msgctxt "20270218.html"
 msgid "It is fully translated in the following languages:"
 msgstr "Het is volledig vertaald in de volgende talen:"
 
 #. list item
-#, fuzzy
-#| msgctxt "20260311.html"
-#| msgid "{{ oneLocale }}"
 msgctxt "20270218.html"
 msgid "{{ oneLocale }}"
 msgstr "{{ oneLocale }}"
 
 #. paragraph
-#, fuzzy
-#| msgctxt "20260311.html"
-#| msgid "It is also partially translated in the following languages:"
 msgctxt "20270218.html"
 msgid "It is also partially translated in the following languages:"
 msgstr "Het is ook gedeeltelijk vertaald in de volgende talen:"
@@ -229,23 +206,12 @@ msgstr "Het is ook gedeeltelijk vertaald in de volgende talen:"
 #. The arguments are the language name and its percentage of completion. Keep
 #. the entries {{ oneLocale }} and {{ oneStatus }} as this, only move the %
 #. and/or reverse the order if needed for your locale.
-#, fuzzy
-#| msgctxt "20260311.html"
-#| msgid "{{ oneLocale }} ({{ oneStatus }}%)"
 msgctxt "20270218.html"
 msgid "{{ oneLocale }} ({{ oneStatus }}%)"
 msgstr "{{ oneLocale }} ({{ oneStatus }}%)"
 
 # paragraph
 #. paragraph
-#, fuzzy
-#| msgctxt "20260204.html"
-#| msgid ""
-#| "You can find packages of this new version for GNU/Linux, Windows, Android "
-#| "and Raspberry Pi on the <a href=\\\"https://gcompris.net/"
-#| "downloads{{ suffix }}.html\\\">download page</a>. This update will also "
-#| "be available soon in the Android Play store, the F-Droid repository and "
-#| "the Windows store."
 msgctxt "20270218.html"
 msgid ""
 "You can find packages of this new version for GNU/Linux, Windows, Android "
@@ -257,14 +223,11 @@ msgstr ""
 "U kunt pakketten van deze nieuwe versie voor GNU/Linux, Windows, Android, en "
 "Raspberry Pi vinden op de <a href=\\\"https://gcompris.net/"
 "downloads{{ suffix }}.html\\\">downloadpagina</a>. Deze opwaardering zal ook "
-"spoedig beschikbaar zijn in de Android Play store, de F-Droid opslagruimte "
-"en Windows store."
+"beschikbaar zijn in de Android Play store, de F-Droid opslagruimte en "
+"Windows store."
 
 # paragraph
 #. paragraph
-#, fuzzy
-#| msgctxt "20260311.html"
-#| msgid "Thank you all, <br/>Timothée & Johnny"
 msgctxt "20270218.html"
 msgid "Thank you all, <br/>Timothée & Johnny"
 msgstr "Allen hartelijk dank, <br/>Timothée & Johnny"

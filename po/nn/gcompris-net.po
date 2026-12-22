@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PROJECT VERSION\n"
 "Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
-"POT-Creation-Date: 2026-09-24 02:17+0000\n"
+"POT-Creation-Date: 2026-12-21 02:35+0000\n"
 "PO-Revision-Date: 2026-11-15 09:40+0100\n"
 "Last-Translator: Karl Ove Hufthammer <karl@huftis.org>\n"
 "Language-Team: Norwegian Nynorsk <l10n-no@nuug.no>\n"
@@ -20,57 +20,6 @@ msgstr ""
 "X-Environment: kde\n"
 "X-Accelerator-Marker: &\n"
 "X-Text-Markup: kde4\n"
-
-#. news title
-msgctxt "20260311.html"
-msgid "Release GCompris 26.1"
-msgstr "GCompris 26.1 er ute"
-
-#. paragraph
-msgctxt "20260311.html"
-msgid "Today we are releasing GCompris version 26.1."
-msgstr "I dag gjev me ut GCompris versjon 26.1."
-
-#. paragraph
-msgctxt "20260311.html"
-msgid "It contains bug fixes and improvements on many activities."
-msgstr "Denne versjonen inneheld feilrettingar og forbetringar for mange aktivitetar."
-
-#. paragraph
-msgctxt "20260311.html"
-msgid "It is fully translated in the following languages:"
-msgstr "Programmet er fullstendig omsett til desse språka:"
-
-#. list item
-msgctxt "20260311.html"
-msgid "{{ oneLocale }}"
-msgstr "{{ oneLocale }}"
-
-#. paragraph
-msgctxt "20260311.html"
-msgid "It is also partially translated in the following languages:"
-msgstr "Det er òg delvis omsett til desse språka:"
-
-#. The arguments are the language name and its percentage of completion. Keep
-#. the entries {{ oneLocale }} and {{ oneStatus }} as this, only move the %
-#. and/or reverse the order if needed for your locale.
-msgctxt "20260311.html"
-msgid "{{ oneLocale }} ({{ oneStatus }}%)"
-msgstr "{{ oneLocale }} ({{ oneStatus }} %)"
-
-#. paragraph
-msgctxt "20260311.html"
-msgid "You can find packages of this new version for GNU/Linux, Windows, Android, and Raspberry Pi on the <a href=\\\"https://gcompris.net/downloads{{ suffix }}.html\\\">download page</a>. Also this update will soon be available in the Android Play store, the F-Droid repository and the Windows store."
-msgstr "Du finn pakkar for denne nye versjonen for GNU/Linux, Windows, Android og Raspberry Pi på <a href=\\\"https://gcompris.net/downloads{{ suffix }}.html\\\">nedlastings­sida</a>. Oppdateringa er òg snart tilgjengeleg på Android Play Store, i F-Droid og på Windows Store."
-
-#. paragraph
-msgctxt "20260311.html"
-msgid ""
-"Thank you all, <br/>"
-"Timothée & Johnny"
-msgstr ""
-"Takk, alle saman!<br/>"
-"Timothée & Johnny"
 
 #. news title
 msgctxt "20260923.html"
@@ -122,6 +71,105 @@ msgid ""
 msgstr ""
 "Takk, alle saman!<br/>"
 "Timothée & Johnny"
+
+#. news title
+msgctxt "20270218.html"
+msgid "Release GCompris 27.0"
+msgstr ""
+
+#. paragraph
+msgctxt "20270218.html"
+msgid "Today we are releasing GCompris version 27.0."
+msgstr ""
+
+#. paragraph
+msgctxt "20270218.html"
+msgid "We are also releasing the second major version of our companion tool for teachers: GCompris-teachers! You can find more information about it on the <a href=\\\"https://gcompris.net/schools{{ suffix }}.html#gcompris-teachers\\\">schools page</a>."
+msgstr ""
+
+#. paragraph
+msgctxt "20270218.html"
+msgid "This new version contains 202 activities, including 5 new ones:"
+msgstr ""
+
+#. list item
+msgctxt "20270218.html"
+msgid "\\\"Compass\\\" is an activity for drawing using a compass to learn about circles and arcs."
+msgstr ""
+
+#. list item
+msgctxt "20270218.html"
+msgid "\\\"Keyboard training\\\" is a simple activity to discover the keyboard and type the letter displayed."
+msgstr ""
+
+#. list item
+msgctxt "20270218.html"
+msgid "\\\"Peg solitaire\\\" is a board game where the goal is to only have one piece on the board at the end."
+msgstr ""
+
+#. list item
+msgctxt "20270218.html"
+msgid "\\\"Polygons\\\" is a geometry activity to learn about special polygons and draw them in a grid."
+msgstr ""
+
+#. list item
+msgctxt "20270218.html"
+msgid "\\\"Sixteen\\\" is a logic game where we need to reproduce the image by sliding rows and columns."
+msgstr ""
+
+#. paragraph
+msgctxt "20270218.html"
+msgid "It also contains bug fixes and improvements on multiple activities."
+msgstr ""
+
+#. paragraph
+msgctxt "20270218.html"
+msgid "We added keyboard controls to multiple activities."
+msgstr ""
+
+#. paragraph
+msgctxt "20270218.html"
+msgid "On the teachers tool, we added new editors and data visualisation for multiple activities, you can find the list in the <a href=\\\"https://invent.kde.org/education/gcompris/-/wikis/Teacher-administration-tool#supported-activities\\\">wiki</a>."
+msgstr ""
+
+#. paragraph
+msgctxt "20270218.html"
+msgid "We also added the possibility to create and send sequences of activities/datasets to the clients."
+msgstr ""
+
+#. paragraph
+msgctxt "20270218.html"
+msgid "It is fully translated in the following languages:"
+msgstr ""
+
+#. list item
+msgctxt "20270218.html"
+msgid "{{ oneLocale }}"
+msgstr ""
+
+#. paragraph
+msgctxt "20270218.html"
+msgid "It is also partially translated in the following languages:"
+msgstr ""
+
+#. The arguments are the language name and its percentage of completion. Keep
+#. the entries {{ oneLocale }} and {{ oneStatus }} as this, only move the %
+#. and/or reverse the order if needed for your locale.
+msgctxt "20270218.html"
+msgid "{{ oneLocale }} ({{ oneStatus }}%)"
+msgstr ""
+
+#. paragraph
+msgctxt "20270218.html"
+msgid "You can find packages of this new version for GNU/Linux, Windows, Android and Raspberry Pi on the <a href=\\\"https://gcompris.net/downloads{{ suffix }}.html\\\">download page</a>. This update will also be available soon in the Android Play store, the F-Droid repository and the Windows store."
+msgstr ""
+
+#. paragraph
+msgctxt "20270218.html"
+msgid ""
+"Thank you all, <br/>"
+"Timothée & Johnny"
+msgstr ""
 
 #: gcompris.py:83
 msgctxt "language name, item list"

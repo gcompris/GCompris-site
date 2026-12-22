@@ -10,7 +10,7 @@ msgstr ""
 "Project-Id-Version: websites-gcompris-net\n"
 "Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
 "POT-Creation-Date: 2026-12-21 02:35+0000\n"
-"PO-Revision-Date: 2026-09-09 11:31+0200\n"
+"PO-Revision-Date: 2026-12-21 12:28+0100\n"
 "Last-Translator: Josep M. Ferrer <txemaq@gmail.com>\n"
 "Language-Team: Catalan <kde-i18n-ca@kde.org>\n"
 "Language: ca\n"
@@ -80,29 +80,16 @@ msgid "Thank you all, <br/>Timothée & Johnny"
 msgstr "Gràcies a tots, <br/>Timothée i Johnny"
 
 #. news title
-#, fuzzy
-#| msgctxt "20260311.html"
-#| msgid "Release GCompris 26.1"
 msgctxt "20270218.html"
 msgid "Release GCompris 27.0"
-msgstr "Llançament del GCompris 26.1"
+msgstr "Llançament del GCompris 27.0"
 
 #. paragraph
-#, fuzzy
-#| msgctxt "20260311.html"
-#| msgid "Today we are releasing GCompris version 26.1."
 msgctxt "20270218.html"
 msgid "Today we are releasing GCompris version 27.0."
-msgstr "Avui fem el llançament del GCompris versió 26.1."
+msgstr "Avui fem el llançament del GCompris versió 27.0."
 
 #. paragraph
-#, fuzzy
-#| msgctxt "20260204.html"
-#| msgid ""
-#| "We are also releasing the first official version of our companion tool "
-#| "for teachers: GCompris-teachers! You can find more information about it "
-#| "on the <a href=\\\"https://gcompris.net/schools{{ suffix }}.html#gcompris-"
-#| "teachers\\\">schools page</a>."
 msgctxt "20270218.html"
 msgid ""
 "We are also releasing the second major version of our companion tool for "
@@ -110,32 +97,24 @@ msgid ""
 "<a href=\\\"https://gcompris.net/schools{{ suffix }}.html#gcompris-teachers\\"
 "\">schools page</a>."
 msgstr ""
-"També llancem la primera versió oficial de la nostra eina d'acompanyament "
+"També llancem la segona versió principal de la nostra eina d'acompanyament "
 "per al professorat: GCompris-teachers! Podeu trobar més informació sobre "
 "ella a la <a href=\\\"https://gcompris.net/schools{{ suffix }}.html#gcompris-"
 "teachers\\\">pàgina d'escoles</a>."
 
 #. paragraph
-#, fuzzy
-#| msgctxt "20260204.html"
-#| msgid "This new version contains 197 activities, including 2 new ones:"
 msgctxt "20270218.html"
 msgid "This new version contains 202 activities, including 5 new ones:"
-msgstr "Aquesta versió nova conté 197 activitats, incloent-hi 2 de noves:"
+msgstr "Aquesta versió nova conté 202 activitats, incloent-hi 5 de noves:"
 
 #. list item
-#, fuzzy
-#| msgctxt "20260204.html"
-#| msgid ""
-#| "\\\"Drawing wheels\\\" is an activity for drawing using a gear rotating "
-#| "in a cogwheel."
 msgctxt "20270218.html"
 msgid ""
 "\\\"Compass\\\" is an activity for drawing using a compass to learn about "
 "circles and arcs."
 msgstr ""
-"«Rodes de dibuix» és una activitat per a dibuixar fent servir un engranatge "
-"girant en una roda dentada."
+"«Compàs» és una activitat per a dibuixar fent servir un compàs per aprendre "
+"sobre cercles i arcs."
 
 #. list item
 msgctxt "20270218.html"
@@ -143,6 +122,8 @@ msgid ""
 "\\\"Keyboard training\\\" is a simple activity to discover the keyboard and "
 "type the letter displayed."
 msgstr ""
+"«Entrenar amb el teclat» és una activitat senzilla per descobrir el teclat i "
+"escriure la lletra que es mostra."
 
 #. list item
 msgctxt "20270218.html"
@@ -150,6 +131,8 @@ msgid ""
 "\\\"Peg solitaire\\\" is a board game where the goal is to only have one "
 "piece on the board at the end."
 msgstr ""
+"«Solitari» és un joc de taula on l'objectiu és tenir només una peça al "
+"tauler al final."
 
 #. list item
 msgctxt "20270218.html"
@@ -157,6 +140,8 @@ msgid ""
 "\\\"Polygons\\\" is a geometry activity to learn about special polygons and "
 "draw them in a grid."
 msgstr ""
+"«Polígons» és una activitat de geometria per aprendre sobre polígons "
+"especials i dibuixar-los en una quadrícula."
 
 #. list item
 msgctxt "20270218.html"
@@ -164,11 +149,10 @@ msgid ""
 "\\\"Sixteen\\\" is a logic game where we need to reproduce the image by "
 "sliding rows and columns."
 msgstr ""
+"«Setze» és un joc de lògica on necessitem reproduir la imatge lliscant files "
+"i columnes."
 
 #. paragraph
-#, fuzzy
-#| msgctxt "20260204.html"
-#| msgid "It also contains bug fixes and improvements on multiple activities."
 msgctxt "20270218.html"
 msgid "It also contains bug fixes and improvements on multiple activities."
 msgstr "També conté correccions d'errors i millores en diverses activitats."
@@ -176,7 +160,7 @@ msgstr "També conté correccions d'errors i millores en diverses activitats."
 #. paragraph
 msgctxt "20270218.html"
 msgid "We added keyboard controls to multiple activities."
-msgstr ""
+msgstr "Hem afegit controls amb teclat a diverses activitats."
 
 #. paragraph
 msgctxt "20270218.html"
@@ -186,6 +170,10 @@ msgid ""
 "kde.org/education/gcompris/-/wikis/Teacher-administration-tool#supported-"
 "activities\\\">wiki</a>."
 msgstr ""
+"A l'eina dels professors, hem afegit editors nous i visualització de dades "
+"per a diverses activitats, podeu trobar la llista a la <a href=\\\"https://"
+"invent.kde.org/education/gcompris/-/wikis/Teacher-administration-"
+"tool#supported-activities\\\">wiki</a>."
 
 #. paragraph
 msgctxt "20270218.html"
@@ -193,27 +181,20 @@ msgid ""
 "We also added the possibility to create and send sequences of activities/"
 "datasets to the clients."
 msgstr ""
+"També hem afegit la possibilitat de crear i enviar seqüències d'activitats/"
+"conjunts de dades als clients."
 
 #. paragraph
-#, fuzzy
-#| msgctxt "20260311.html"
-#| msgid "It is fully translated in the following languages:"
 msgctxt "20270218.html"
 msgid "It is fully translated in the following languages:"
 msgstr "Està traduït completament als idiomes següents:"
 
 #. list item
-#, fuzzy
-#| msgctxt "20260311.html"
-#| msgid "{{ oneLocale }}"
 msgctxt "20270218.html"
 msgid "{{ oneLocale }}"
 msgstr "{{ oneLocale }}"
 
 #. paragraph
-#, fuzzy
-#| msgctxt "20260311.html"
-#| msgid "It is also partially translated in the following languages:"
 msgctxt "20270218.html"
 msgid "It is also partially translated in the following languages:"
 msgstr "També està traduït parcialment als idiomes següents:"
@@ -221,22 +202,11 @@ msgstr "També està traduït parcialment als idiomes següents:"
 #. The arguments are the language name and its percentage of completion. Keep
 #. the entries {{ oneLocale }} and {{ oneStatus }} as this, only move the %
 #. and/or reverse the order if needed for your locale.
-#, fuzzy
-#| msgctxt "20260311.html"
-#| msgid "{{ oneLocale }} ({{ oneStatus }}%)"
 msgctxt "20270218.html"
 msgid "{{ oneLocale }} ({{ oneStatus }}%)"
 msgstr "{{ oneLocale }} ({{ oneStatus }}%)"
 
 #. paragraph
-#, fuzzy
-#| msgctxt "20260204.html"
-#| msgid ""
-#| "You can find packages of this new version for GNU/Linux, Windows, Android "
-#| "and Raspberry Pi on the <a href=\\\"https://gcompris.net/"
-#| "downloads{{ suffix }}.html\\\">download page</a>. This update will also "
-#| "be available soon in the Android Play store, the F-Droid repository and "
-#| "the Windows store."
 msgctxt "20270218.html"
 msgid ""
 "You can find packages of this new version for GNU/Linux, Windows, Android "
@@ -253,9 +223,6 @@ msgstr ""
 
 # paragraph
 #. paragraph
-#, fuzzy
-#| msgctxt "20260311.html"
-#| msgid "Thank you all, <br/>Timothée & Johnny"
 msgctxt "20270218.html"
 msgid "Thank you all, <br/>Timothée & Johnny"
 msgstr "Gràcies a tots, <br/>Timothée i Johnny"
