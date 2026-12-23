@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: PROJECT VERSION\n"
 "Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
 "POT-Creation-Date: 2026-12-21 02:35+0000\n"
-"PO-Revision-Date: 2026-09-09 12:32+0100\n"
+"PO-Revision-Date: 2026-12-22 18:08+0100\n"
 "Last-Translator: Eloy Cuadra <ecuadra@eloihr.net>\n"
 "Language-Team: Spanish <kde-l10n-es@kde.org>\n"
 "Language: es\n"
@@ -17,7 +17,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "Generated-By: Babel 0.9.6\n"
-"X-Generator: Lokalize 26.08.0\n"
+"X-Generator: Lokalize 26.12.0\n"
 
 # news title
 #. news title
@@ -80,20 +80,14 @@ msgstr "Gracias a todos, <br/>Timothée y Johnny"
 
 # news title
 #. news title
-#, fuzzy
-#| msgctxt "20260311.html"
-#| msgid "Release GCompris 26.1"
 msgctxt "20270218.html"
 msgid "Release GCompris 27.0"
-msgstr "Lanzamiento de GCompris 26.1"
+msgstr "Lanzamiento de GCompris 27.0"
 
 #. paragraph
-#, fuzzy
-#| msgctxt "20260311.html"
-#| msgid "Today we are releasing GCompris version 26.1."
 msgctxt "20270218.html"
 msgid "Today we are releasing GCompris version 27.0."
-msgstr "Hoy hemos publicado GCompris versión 26.1."
+msgstr "Hoy hemos publicado GCompris versión 27.0."
 
 #. paragraph
 msgctxt "20270218.html"
@@ -103,11 +97,15 @@ msgid ""
 "<a href=\\\"https://gcompris.net/schools{{ suffix }}.html#gcompris-teachers\\"
 "\">schools page</a>."
 msgstr ""
+"También publicamos la segunda versión principal de nuestra herramienta "
+"complementaria para profesores: GCompris-teachers. Puede encontrar más "
+"información sobre ella en la <a href=\\\"https://gcompris.net/"
+"schools{{ suffix }}.html#gcompris-teachers\\\">página de escuelas</a>."
 
 #. paragraph
 msgctxt "20270218.html"
 msgid "This new version contains 202 activities, including 5 new ones:"
-msgstr ""
+msgstr "Esta nueva versión contiene 202 actividades, incluidas 5 nuevas:"
 
 #. list item
 msgctxt "20270218.html"
@@ -115,6 +113,8 @@ msgid ""
 "\\\"Compass\\\" is an activity for drawing using a compass to learn about "
 "circles and arcs."
 msgstr ""
+"«Compás» es una actividad de dibujo que usa un compás para aprender sobre "
+"círculos y arcos."
 
 #. list item
 msgctxt "20270218.html"
@@ -122,6 +122,8 @@ msgid ""
 "\\\"Keyboard training\\\" is a simple activity to discover the keyboard and "
 "type the letter displayed."
 msgstr ""
+"«Practica con el teclado» es una sencilla actividad para descubrir el "
+"teclado y escribir la tecla que se muestra."
 
 #. list item
 msgctxt "20270218.html"
@@ -129,6 +131,8 @@ msgid ""
 "\\\"Peg solitaire\\\" is a board game where the goal is to only have one "
 "piece on the board at the end."
 msgstr ""
+"«Solitario» es un juego de tablero donde el objetivo es quedarse con una "
+"única pieza en el tablero."
 
 #. list item
 msgctxt "20270218.html"
@@ -136,6 +140,8 @@ msgid ""
 "\\\"Polygons\\\" is a geometry activity to learn about special polygons and "
 "draw them in a grid."
 msgstr ""
+"«Polígonos» es una actividad de geometría para aprender sobre polígonos "
+"especiales y dibujarlos en una cuadrícula."
 
 #. list item
 msgctxt "20270218.html"
@@ -143,19 +149,19 @@ msgid ""
 "\\\"Sixteen\\\" is a logic game where we need to reproduce the image by "
 "sliding rows and columns."
 msgstr ""
+"«Dieciséis» es un juego de lógica donde tenemos que reproducir una imagen "
+"deslizando filas y columnas."
 
 #. paragraph
-#, fuzzy
-#| msgctxt "20260311.html"
-#| msgid "It contains bug fixes and improvements on many activities."
 msgctxt "20270218.html"
 msgid "It also contains bug fixes and improvements on multiple activities."
-msgstr "Contiene correcciones de fallos y mejoras en muchas actividades."
+msgstr ""
+"También contiene correcciones de fallos y mejoras en varias actividades."
 
 #. paragraph
 msgctxt "20270218.html"
 msgid "We added keyboard controls to multiple activities."
-msgstr ""
+msgstr "Hemos añadido controles de teclado a múltiples actividades."
 
 #. paragraph
 msgctxt "20270218.html"
@@ -165,6 +171,10 @@ msgid ""
 "kde.org/education/gcompris/-/wikis/Teacher-administration-tool#supported-"
 "activities\\\">wiki</a>."
 msgstr ""
+"En la herramienta para docentes, hemos añadido nuevos editores y visores de "
+"datos para múltiples actividades. Se puede encontrar la lista en la <a href="
+"\\\"https://invent.kde.org/education/gcompris/-/wikis/Teacher-administration-"
+"tool#supported-activities\\\">wiki</a>."
 
 #. paragraph
 msgctxt "20270218.html"
@@ -172,27 +182,20 @@ msgid ""
 "We also added the possibility to create and send sequences of activities/"
 "datasets to the clients."
 msgstr ""
+"También hemos añadido la posibilidad de crear y enviar secuencias de "
+"actividades y conjuntos de datos a los clientes."
 
 #. paragraph
-#, fuzzy
-#| msgctxt "20260311.html"
-#| msgid "It is fully translated in the following languages:"
 msgctxt "20270218.html"
 msgid "It is fully translated in the following languages:"
 msgstr "Está completamente traducido a los siguientes idiomas:"
 
 #. list item
-#, fuzzy
-#| msgctxt "20260311.html"
-#| msgid "{{ oneLocale }}"
 msgctxt "20270218.html"
 msgid "{{ oneLocale }}"
 msgstr "{{ oneLocale }}"
 
 #. paragraph
-#, fuzzy
-#| msgctxt "20260311.html"
-#| msgid "It is also partially translated in the following languages:"
 msgctxt "20270218.html"
 msgid "It is also partially translated in the following languages:"
 msgstr "También está parcialmente traducido a los siguientes idiomas:"
@@ -200,22 +203,11 @@ msgstr "También está parcialmente traducido a los siguientes idiomas:"
 #. The arguments are the language name and its percentage of completion. Keep
 #. the entries {{ oneLocale }} and {{ oneStatus }} as this, only move the %
 #. and/or reverse the order if needed for your locale.
-#, fuzzy
-#| msgctxt "20260311.html"
-#| msgid "{{ oneLocale }} ({{ oneStatus }}%)"
 msgctxt "20270218.html"
 msgid "{{ oneLocale }} ({{ oneStatus }}%)"
 msgstr "{{ oneLocale }} ({{ oneStatus }}%)"
 
 #. paragraph
-#, fuzzy
-#| msgctxt "20260311.html"
-#| msgid ""
-#| "You can find packages of this new version for GNU/Linux, Windows, "
-#| "Android, and Raspberry Pi on the <a href=\\\"https://gcompris.net/"
-#| "downloads{{ suffix }}.html\\\">download page</a>. Also this update will "
-#| "soon be available in the Android Play store, the F-Droid repository and "
-#| "the Windows store."
 msgctxt "20270218.html"
 msgid ""
 "You can find packages of this new version for GNU/Linux, Windows, Android "
@@ -232,9 +224,6 @@ msgstr ""
 
 # paragraph
 #. paragraph
-#, fuzzy
-#| msgctxt "20260311.html"
-#| msgid "Thank you all, <br/>Timothée & Johnny"
 msgctxt "20270218.html"
 msgid "Thank you all, <br/>Timothée & Johnny"
 msgstr "Gracias a todos, <br/>Timothée y Johnny"
