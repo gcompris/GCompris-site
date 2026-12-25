@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: GCompris\n"
 "Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
 "POT-Creation-Date: 2026-12-21 02:35+0000\n"
-"PO-Revision-Date: 2026-09-12 20:32+0200\n"
+"PO-Revision-Date: 2026-12-24 15:46+0100\n"
 "Last-Translator: Igor Dobrača <igor.dobraca@gmail.com>\n"
 "Language-Team: Croatian <kde-croatia-list@lists.sourceforge.net>\n"
 "Language: hr\n"
@@ -17,6 +17,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n"
 "%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
+"X-Generator: Poedit 3.10\n"
 
 #. news title
 msgctxt "20260923.html"
@@ -76,29 +77,16 @@ msgid "Thank you all, <br/>Timothée & Johnny"
 msgstr "Hvala svima, <br/>Timothée & Johnny"
 
 #. news title
-#, fuzzy
-#| msgctxt "20260311.html"
-#| msgid "Release GCompris 26.1"
 msgctxt "20270218.html"
 msgid "Release GCompris 27.0"
-msgstr "Izdanje GCompris 26.1"
+msgstr "Izdanje GCompris 27.0"
 
 #. paragraph
-#, fuzzy
-#| msgctxt "20260311.html"
-#| msgid "Today we are releasing GCompris version 26.1."
 msgctxt "20270218.html"
 msgid "Today we are releasing GCompris version 27.0."
-msgstr "Danas smo objavili GCompris verziju 26.1."
+msgstr "Danas smo objavili GCompris verziju 27.0."
 
 #. paragraph
-#, fuzzy
-#| msgctxt "20260204.html"
-#| msgid ""
-#| "We are also releasing the first official version of our companion tool "
-#| "for teachers: GCompris-teachers! You can find more information about it "
-#| "on the <a href=\\\"https://gcompris.net/schools{{ suffix }}.html#gcompris-"
-#| "teachers\\\">schools page</a>."
 msgctxt "20270218.html"
 msgid ""
 "We are also releasing the second major version of our companion tool for "
@@ -106,32 +94,24 @@ msgid ""
 "<a href=\\\"https://gcompris.net/schools{{ suffix }}.html#gcompris-teachers\\"
 "\">schools page</a>."
 msgstr ""
-"Također objavljujemo prvu službenu verziju našeg dodatnog alata za učitelje: "
-"GCompris-teachers! Više informacija o alatu možete pronaći na stranici <a "
+"Također objavljujemo drugu glavnu verziju našeg pratećeg alata za "
+"nastavnike: GCompris-teachers! Više informacija o njemu možete pronaći na <a "
 "href=\\\"https://gcompris.net/schools{{ suffix }}.html#gcompris-teachers\\"
-"\">Škole</a>."
+"\">stranici za škole</a>."
 
 #. paragraph
-#, fuzzy
-#| msgctxt "20260204.html"
-#| msgid "This new version contains 197 activities, including 2 new ones:"
 msgctxt "20270218.html"
 msgid "This new version contains 202 activities, including 5 new ones:"
-msgstr "Sadrži 197 aktivnosti, uključujući 2 nove:"
+msgstr "Ova nova verzija sadrži 202 aktivnosti, uključujući 5 novih:"
 
 #. list item
-#, fuzzy
-#| msgctxt "20260204.html"
-#| msgid ""
-#| "\\\"Drawing wheels\\\" is an activity for drawing using a gear rotating "
-#| "in a cogwheel."
 msgctxt "20270218.html"
 msgid ""
 "\\\"Compass\\\" is an activity for drawing using a compass to learn about "
 "circles and arcs."
 msgstr ""
-"\\\"Crtanje zupčanicima\\\" je aktivnost crtanja koristeći zupčanik koji se "
-"okreće unutar unutrašnjeg zupčanika."
+"\\„Šestar\\” je aktivnost crtanja pomoću šestara, namijenjena upoznavanju s "
+"kružnicama i kružnim lukovima."
 
 #. list item
 msgctxt "20270218.html"
@@ -139,6 +119,8 @@ msgid ""
 "\\\"Keyboard training\\\" is a simple activity to discover the keyboard and "
 "type the letter displayed."
 msgstr ""
+"\\„Vježbanje korištenja tipkovnice (daktilografija)\\” jednostavna je "
+"aktivnost za upoznavanje tipkovnice i upisivanje prikazanog slova."
 
 #. list item
 msgctxt "20270218.html"
@@ -146,6 +128,8 @@ msgid ""
 "\\\"Peg solitaire\\\" is a board game where the goal is to only have one "
 "piece on the board at the end."
 msgstr ""
+"\\„Peg solitaire\\” je društvena igra u kojoj je cilj na kraju na ploči "
+"imati samo jednu figuru."
 
 #. list item
 msgctxt "20270218.html"
@@ -153,6 +137,8 @@ msgid ""
 "\\\"Polygons\\\" is a geometry activity to learn about special polygons and "
 "draw them in a grid."
 msgstr ""
+"\\„Poligoni\\” je geometrijska aktivnost namijenjena učenju o posebnim "
+"poligonima i njihovu crtanju na mreži."
 
 #. list item
 msgctxt "20270218.html"
@@ -160,22 +146,18 @@ msgid ""
 "\\\"Sixteen\\\" is a logic game where we need to reproduce the image by "
 "sliding rows and columns."
 msgstr ""
+"\\„Slagalica 16\\” je logička igra u kojoj trebamo reproducirati sliku "
+"pomicanjem redaka i stupaca."
 
 #. paragraph
-#, fuzzy
-#| msgctxt "20260204.html"
-#| msgid "It also contains bug fixes and improvements on multiple activities."
 msgctxt "20270218.html"
 msgid "It also contains bug fixes and improvements on multiple activities."
-msgstr "Sadrži ispravke pogrešaka i grafička poboljšanja više aktivnosti."
+msgstr "Također sadrži ispravke pogrešaka i poboljšanja u više aktivnosti."
 
 #. paragraph
-#, fuzzy
-#| msgctxt "20220121.html"
-#| msgid "Add bold tag for Keyboard controls line on path encoding activities."
 msgctxt "20270218.html"
 msgid "We added keyboard controls to multiple activities."
-msgstr "Add bold tag for Keyboard controls line on path encoding activities."
+msgstr "Dodali smo kontrole putem tipkovnice u više aktivnosti."
 
 #. paragraph
 msgctxt "20270218.html"
@@ -185,6 +167,10 @@ msgid ""
 "kde.org/education/gcompris/-/wikis/Teacher-administration-tool#supported-"
 "activities\\\">wiki</a>."
 msgstr ""
+"U alat za nastavnike dodali smo nove uređivače i vizualizaciju podataka za "
+"niz aktivnosti; popis možete pronaći na <a href=\\\"https://invent.kde.org/"
+"education/gcompris/-/wikis/Teacher-administration-tool#supported-activities\\"
+"\">wikiju</a>."
 
 #. paragraph
 msgctxt "20270218.html"
@@ -192,27 +178,20 @@ msgid ""
 "We also added the possibility to create and send sequences of activities/"
 "datasets to the clients."
 msgstr ""
+"Također smo dodali mogućnost kreiranja i slanja nizova aktivnosti/skupova "
+"podataka klijentima."
 
 #. paragraph
-#, fuzzy
-#| msgctxt "20260311.html"
-#| msgid "It is fully translated in the following languages:"
 msgctxt "20270218.html"
 msgid "It is fully translated in the following languages:"
 msgstr "U potpunosti je preveden na sljedeće jezike:"
 
 #. list item
-#, fuzzy
-#| msgctxt "20260311.html"
-#| msgid "{{ oneLocale }}"
 msgctxt "20270218.html"
 msgid "{{ oneLocale }}"
 msgstr "{{ oneLocale }}"
 
 #. paragraph
-#, fuzzy
-#| msgctxt "20260311.html"
-#| msgid "It is also partially translated in the following languages:"
 msgctxt "20270218.html"
 msgid "It is also partially translated in the following languages:"
 msgstr "Također je djelomično preveden na sljedeće jezike:"
@@ -220,22 +199,11 @@ msgstr "Također je djelomično preveden na sljedeće jezike:"
 #. The arguments are the language name and its percentage of completion. Keep
 #. the entries {{ oneLocale }} and {{ oneStatus }} as this, only move the %
 #. and/or reverse the order if needed for your locale.
-#, fuzzy
-#| msgctxt "20260311.html"
-#| msgid "{{ oneLocale }} ({{ oneStatus }}%)"
 msgctxt "20270218.html"
 msgid "{{ oneLocale }} ({{ oneStatus }}%)"
 msgstr "{{ oneLocale }} ({{ oneStatus }}%)"
 
 #. paragraph
-#, fuzzy
-#| msgctxt "20260204.html"
-#| msgid ""
-#| "You can find packages of this new version for GNU/Linux, Windows, Android "
-#| "and Raspberry Pi on the <a href=\\\"https://gcompris.net/"
-#| "downloads{{ suffix }}.html\\\">download page</a>. This update will also "
-#| "be available soon in the Android Play store, the F-Droid repository and "
-#| "the Windows store."
 msgctxt "20270218.html"
 msgid ""
 "You can find packages of this new version for GNU/Linux, Windows, Android "
@@ -244,16 +212,12 @@ msgid ""
 "available soon in the Android Play store, the F-Droid repository and the "
 "Windows store."
 msgstr ""
-"Kao i obično, možete pronaći pakete nove verzije za GNU/Linux, Windows, "
-"Android, Raspberry Pi na <a href=\\\"https://gcompris.net/"
-"downloads{{ suffix }}.html\\\">stranici za preuzimanje</a>. Ovo ažuriranje "
-"će također uskoro biti dostupno u Android Play trgovini, F-Droid "
-"repozitoriju i Windows trgovini."
+"Pakete ove nove verzije za GNU/Linux, Windows, Android i Raspberry Pi možete "
+"pronaći na <a href=\\\"https://gcompris.net/downloads{{ suffix }}.html\\"
+"\">stranici za preuzimanje</a>. Ovo će ažuriranje uskoro biti dostupno i u "
+"trgovini Android Play, repozitoriju F-Droid te trgovini Windows."
 
 #. paragraph
-#, fuzzy
-#| msgctxt "20260311.html"
-#| msgid "Thank you all, <br/>Timothée & Johnny"
 msgctxt "20270218.html"
 msgid "Thank you all, <br/>Timothée & Johnny"
 msgstr "Hvala svima, <br/>Timothée & Johnny"
